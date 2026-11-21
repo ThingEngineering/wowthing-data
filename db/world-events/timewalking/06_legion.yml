@@ -160,9 +160,9 @@ things:
         costs:
           1166: 1200
 
-      - id: 234953 # Edge of the First Blade [1h sword]
-        costs:
-          1166: 1200
+      # - id: 234953 # Edge of the First Blade [1h sword]
+      #   costs:
+      #     1166: 1200
 
       - id: 234959 # Key to the Halls [dagger]
         costs:
@@ -188,9 +188,9 @@ things:
         costs:
           1166: 1800
 
-      - id: 234952 # Crux of Blind Faith [staff]
-        costs:
-          1166: 1500
+      # - id: 234952 # Crux of Blind Faith [staff]
+      #   costs:
+      #     1166: 1500
 
       - id: 234957 # Monstrous Gluttony [shield]
         costs:
