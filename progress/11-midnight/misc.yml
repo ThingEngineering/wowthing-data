@@ -77,6 +77,9 @@ groups:
       - id: 98960
         name: "Nalorakk's Rest"
 
+      - id: 98959
+        name: "Kindo'jan, The First Hash'ey"
+
 - name: "Legends Never Die"
   icon: "achievement/61574"
   iconText: "Relic"
