@@ -1,0 +1,141 @@
+things:
+  - id: 257598
+    type: "vendor"
+    name: "Second Mate Sluggs"
+
+    locations:
+      here: # the_coiled_isle
+        - 51.6 49.8
+
+    groups:
+      - name: "{faction:2773} - Misc"
+        range: 2
+        sortKey: "rep-tokka-1"
+
+      - name: "{faction:2773} - Decor"
+        range: 6
+        sortKey: "rep-tokka-2"
+
+      - name: "{faction:2773} - Professions"
+        range: 11
+        sortKey: "rep-tokka-3"
+
+      - name: "{faction:2773} - Transmog"
+        range: 3
+        sortKey: "rep-tokka-9"
+
+    contents:
+
+      - id: 275653 # Sea-Dwelling Isle Serpent [mount]
+        costs:
+          3546: 2500
+        requirements: &r5
+          - "reputation 2773 renown-5" # Bloodsworn Crew
+
+      - id: 275020 # Venom Elemental [pet]
+        costs:
+          3316: 2500
+        requirements: &r4
+          - "reputation 2773 renown-4" # Venom Trawler
+
+      - id: 277923 # Aged Tortollan Scroll Case [decor]
+        costs:
+          3316: 150
+        requirements: &r2
+          - "reputation 2773 renown-2" # Doomed Sailor
+
+      - id: 277927 # Yellowed Kelp Pile [decor]
+        costs:
+          3316: 250
+        requirements: *r2
+
+      - id: 277931 # Hanging Yellowed Kelp [decor]
+        costs:
+          3316: 250
+        requirements: &r3
+          - "reputation 2773 renown-3" # Cursed Angler
+
+      - id: 277925 # Blue Tortollan Signpost [decor]
+        costs:
+          3316: 250
+        requirements: *r4
+
+      - id: 277929 # Rustic Fishing Rack [decor]
+        costs:
+          3316: 500
+        requirements: *r4
+
+      - id: 277921 # Traditional Tortollan Tent [decor]
+        costs:
+          3316: 500
+        requirements: *r5
+
+      - id: 271891 # Recipe: Alluring Nostrum [alchemy]
+        costs:
+          3256: 150
+        requirements: *r3
+
+      - id: 278332 # Recipe: Puffer Plate [cooking]
+        costs:
+          3316: 1500
+        requirements: *r2
+
+      - id: 275301 # Recipe: Feast of Knowledge [cooking]
+        costs:
+          3316: 1500
+        requirements: *r4
+
+      - id: 275318 # Schematic: Proudmoore Ship-in-a-Bottle [engineering]
+        costs:
+          3259: 150
+        requirements: *r3
+
+      - id: 275018 # Recipe: Coiled Stargorger Lure [fishing]
+        costs:
+          3316: 1500
+        requirements: *r3
+
+      - id: 275012 # Recipe: Tokka's Multi-Ward [fishing]
+        costs:
+          3316: 1500
+        requirements: *r4
+
+      - id: 275693 # Design: Opalescent Amani Peridot [jewelcrafting]
+        costs:
+          3262: 150
+        requirements: *r3
+
+      - id: 275336 # Pattern: Mounted Moby [leatherworking]
+        costs:
+          3263: 150
+        requirements: *r3
+
+      - id: 244790 # The Coiled Huntress [fishing rod]
+        costs:
+          3316: 6000
+        requirements: *r5
+
+      - id: 278337 # Amber Pearl [fishing rod - amber]
+        costs:
+          3546: 50
+        requirements: *r5
+
+      - id: 278336 # Sinful Pearl [fishing rod - red]
+        costs:
+          3316: 25
+        requirements: *r5
+
+      - id: 274802 # Envenomed Gavel [1h ? mace]
+        costs:
+          3546: 500
+        requirements: *r5
+
+      - id: 274796 # Envenomed Deathblade [2h ? sword]
+        costs:
+          3546: 500
+        requirements: *r5
+
+      - id: 274814 # Envenomed Game Ripper [polearm]
+        costs:
+          3546: 1000
+        requirements: *r5

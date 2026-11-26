@@ -1,0 +1,50 @@
+things:
+  - id: 253843
+    type: "vendor"
+    name: "Navigator Otoola"
+    note: "Watcher of Sea Stars"
+
+    locations:
+      here: # the_coiled_isle
+        - 57.2 48.2
+
+    groups:
+      - name: "{faction:2773} - Misc"
+        range: 2
+        sortKey: "rep-tokka-1"
+
+      - name: "{faction:2773} - Professions"
+        range: -1
+        sortKey: "rep-tokka-3"
+
+    contents:
+
+      - id: 274817 # Gold Starfish [toy]
+        costs:
+          3316: 750
+          1274595: 10
+
+      - id: 278557 # Otoola's Recognition [toy]
+        costs:
+          3316: 750
+          1274595: 10
+
+      - id: 275271 # Recipe: Venom-Spiced Cutlets [cooking]
+        costs:
+          3316: 750
+          1274596: 250
+
+      - id: 275314 # Formula: Enchanted Voidwell Fish [enchanting]
+        costs:
+          3316: 750
+          1274597: 50
+
+      - id: 275697 # Design: Roaring Amani Garnet [jewelcrafting]
+        costs:
+          3316: 750
+          1274597: 50
+
+      - id: 275342 # Pattern: Tortollan Slingsack [tailoring]
+        costs:
+          3316: 750
+          1274597: 50
