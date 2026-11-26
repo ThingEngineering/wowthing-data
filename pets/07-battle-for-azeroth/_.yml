@@ -1,14 +1,6 @@
 name: Battle for Azeroth
 groups:
 
-- name: Achievements
-  things:
-  - 2442 # Bumbles (Let's Bee Friends)
-  - 2431 # Dreadtick Leecher (Battle Safari)
-  - 2202 # Miimii (How to Keep a Mummy)
-  - 2844 # Reek (Reeking of Visions)
-  - 2535 # Wicker Wraith (Family Battler)
-
 - name: Events
   things:
   - 2792 # Papi

@@ -1,0 +1,20 @@
+name: "Achievements"
+groups:
+
+- name: "Pet Battles"
+  things:
+    - 4910 # Do, child of Filo (Midnight Safari)
+    - 5132 # Zesty (The Coiled Isle Safari)
+
+- name: "Instances"
+  things:
+    - 4803 # Niblet (Midnight Dungeon Hero)
+    - 5130 # Ula'took (No Egg Scramble, Midnight Raids)
+
+- name: "Misc"
+  things:
+    - 5039 # Cappy (Cosmic Exterminator)
+    - 5012 # Sootpaw (Treasures of Eversong Woods)
+    - 5073 # Frosticus Maximus (Ultradon Carnage)
+    - 5074 # Silento (Showdown Success: Naigtal + Val)
+    - 5131 # Ki'clak (A Stack of Snacks, ??)

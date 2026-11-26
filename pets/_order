@@ -1,4 +1,5 @@
 *
+    achievements.yml
     drops.yml
     instances.yml
     professions.yml
@@ -51,7 +52,6 @@
 
 -
 
-achievements.yml
 challenge_dungeons.yml
 misc.yml
 money.yml
@@ -66,6 +66,20 @@ world_events/_world_events.yml
     world_events/timewalking.yml
 
 -
+
+achievements.yml
+    11-midnight/achievements.yml Midnight
+    10-the-war-within/achievements.yml The War Within
+    09-dragonflight/achievements.yml Dragonflight
+    08-shadowlands/achievements.yml Shadowlands
+    07-battle-for-azeroth/achievements.yml Battle for Azeroth
+    06-legion/achievements.yml Legion
+    05-warlords-of-draenor/achievements.yml Warlords of Draenor
+    04-mists-of-pandaria/achievements.yml Mists of Pandaria
+    03-cataclysm/achievements.yml Cataclysm
+    02-wrath-of-the-lich-king/achievements.yml Wrath of the Lich King
+    01-the-burning-crusade/achievements.yml Burning Crusade
+    00-classic/achievements.yml Classic
 
 drops.yml
     11-midnight/drops.yml Midnight

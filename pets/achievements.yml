@@ -1,32 +1,15 @@
 name: Achievements
 groups:
 
-- name: Achievements
-  things:
-  - 2402 # Brutus (Toyboy Tycoon)
-  - 666 # Elayna (Glory of the Tomb Raider)
-  - 835 # Hopling (Ling-Ting's Herbal Journey)
-  - 199 # Kirin Tor Familiar (Higher Learning)
-  - 1930 # Lagan (Poor Unfortunate Souls, Maw of Souls)
-  - 2158 # Mailemental (Priority Mail)
-  - 2202 # Miimii (How to Keep a Mummy)
-  - 265 # Pebble (Rock Lover)
-  - 1903 # Zoom (Zoom!, Stonedark Grotto)
-
 - name: Misc
   things:
-  - 856 # Jade Tentacle (? - 400 pet achievement points)
-  - 820 # Singing Cricket (Pro Pet Mob - 75 pets to level 25)
+    - 856 # Jade Tentacle (? - 400 pet achievement points)
+    - 820 # Singing Cricket (Pro Pet Mob - 75 pets to level 25)
 
 - name: Battling
   things:
-  - 2431 # Dreadtick Leecher (Battle Safari)
-  - 2683 # Kelpfin (Team Aquashock)
-  - 1411 # Royal Peachick (Draenor Safari)
-  - 1938 # Rescued Fawn (Legion Safari)
-  - 1184 # Stunted Direhorn (Brutal Pet Brawler)
-  - 1605 # Trunks (An Awfully Big Adventure)
-  - 3079 # Winterleaf Spriggan (Abhorrent Adversaries of the Afterlife)
+    - 1184 # Stunted Direhorn (Brutal Pet Brawler)
+    - 1605 # Trunks (An Awfully Big Adventure)
 
 - name: Collecting
   things:
@@ -44,28 +27,8 @@ groups:
     - 3263 # Secretive Frogduck (Proven Pet Parent - 1400 unique pets)
     - 3262 # Violet Violence (What Can I Say? They Love Me - 1600 unique pets)
     - 3265 # Mister Muskoxeles (Good Things Come in Small Packages - 1800 unique pets)
-
-- name: "Family"
-  things:
-    - 3519 # Byrn (Family Battler of Eastern Kingdoms)
-    - 4913 # Moon Darter (Family Battler of Kalimdor)
-    - 5026 # Lil'Kruul (Family Battler of Outland)
-    - 4475 # Webbers (Family Battler of Northrend)
-    - 5027 # Furiostraza (Family Battler of Cataclysm)
-    - 1933 # Nightmare Treant (Family Familiar) Legion
-    - 2113 # Felclaw Marsuul (Family Fighter) Argus
-    - 2535 # Wicker Wraith (Family Battler) Kul Tiras/Zandalar
-    - 3067 # Spriggan Trickster (Family Exorcist) Shadowlands
-    - 3406 # Lady Feathersworth (Family Battler of the Dragon Isles)
-    - 3294 # Gerald (Family Battler of Zaralek Cavern)
-    - 4490 # Fuzzy (Family Battler of Khaz Algar)
-    - 4631 # Foreman (Family Battler of Undermine)
+    - 2402 # Brutus (Toybox Tycoon - 400 toys)
 
 - name: Instances
   things:
-  - 250 # Perky Pug (Looking For Multitudes)
-  - 1145 # Mr. Bigglesworth (Raiding With Leashes)
-  - 1236 # Tito (Raiding With Leashes II)
-  - 1635 # K'ute (Raiding With Leashes III)
-  - 2093 # Amalgam of Destruction (Raiding with Leashes V: Cataclysm)
-  - 2591 # Happiness (Raiding with Leashes VI: Pets of Pandaria)
+    - 250 # Perky Pug (Looking For Multitudes)

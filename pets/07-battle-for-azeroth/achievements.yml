@@ -1,0 +1,17 @@
+name: "Achievements"
+groups:
+
+- name: "Pet Battles"
+  things:
+    - 2431 # Dreadtick Leecher (Battle Safari)
+    - 2683 # Kelpfin (Team Aquashock) Mechagon/Nazjatar
+    - 2535 # Wicker Wraith (Family Battler) Kul Tiras/Zandalar
+
+- name: "Instances"
+  things:
+    - 2202 # Miimii (How to Keep a Mummy)
+    - 2844 # Reek (Reeking of Visions)
+
+- name: "Quests"
+  things:
+    - 2442 # Bumbles (Let's Bee Friends)

@@ -1,0 +1,14 @@
+name: "Achievements"
+groups:
+
+- name: "Pet Battles"
+  things:
+    - 5027 # Furiostraza (Family Battler of Cataclysm)
+
+- name: "Instances"
+  things:
+    - 2093 # Amalgam of Destruction (Raiding with Leashes V: Cataclysm)
+
+- name: "Quests"
+  things:
+    - 265 # Pebble (Rock Lover)

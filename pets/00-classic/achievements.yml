@@ -1,0 +1,11 @@
+name: "Achievements"
+groups:
+
+- name: "Pet Battles"
+  things:
+    - 3519 # Byrn (Family Battler of Eastern Kingdoms)
+    - 4913 # Moon Darter (Family Battler of Kalimdor)
+
+- name: "Instances"
+  things:
+    - 1145 # Mr. Bigglesworth (Raiding With Leashes)

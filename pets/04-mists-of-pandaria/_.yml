@@ -1,10 +1,6 @@
 name: Mists of Pandaria
 groups:
 
-- name: Achievements
-  things:
-  - 2591 # Happiness (Raiding with Leashes VI: Pets of Pandaria)
-
 - name: Quests
   things:
   - 847 # Fishy (Let Them Burn, The Jade Forest)

@@ -1,9 +1,9 @@
 name: Wrath of the Lich King
 groups:
 
-- name: "Achievements"
+- name: "Quests"
   things:
-    - 4475 # Webbers (Family Battler of Northrend)
+    - 2888 # Glimr (Guardian of the Smallest, Grizzly Hills)
 
 - name: Reputations
   things:

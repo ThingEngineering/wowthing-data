@@ -1,0 +1,17 @@
+name: "Achievements"
+groups:
+
+- name: "Pet Battles"
+  things:
+    - 3067 # Spriggan Trickster (Family Exorcist) Shadowlands
+    - 3079 # Winterleaf Spriggan (Abhorrent Adversaries of the Afterlife)
+
+- name: "Instances"
+  things:
+    - 3041 # Death Seeker (Twisting Corridors: Layer 2)
+    - 3221 # Lightless Tormentor (The Jailer's Gauntlet: Layer 1)
+    - 3132 # Mord'al Eveningstar (Many, Many Things)
+
+- name: "Misc"
+  things:
+    - 3101 # Sly (A Sly Fox)

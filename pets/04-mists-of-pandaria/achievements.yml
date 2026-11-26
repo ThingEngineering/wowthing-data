@@ -1,0 +1,7 @@
+name: "Achievements"
+groups:
+
+- name: "Instances"
+  things:
+    - 2591 # Happiness (Raiding with Leashes VI: Pets of Pandaria)
+    - 835 # Hopling (Ling-Ting's Herbal Journey)

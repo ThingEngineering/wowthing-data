@@ -1,0 +1,10 @@
+name: "Achievements"
+groups:
+
+- name: "Pet Battles"
+  things:
+    - 5026 # Lil'Kruul (Family Battler of Outland)
+
+- name: "Instances"
+  things:
+    - 1236 # Tito (Raiding With Leashes II)

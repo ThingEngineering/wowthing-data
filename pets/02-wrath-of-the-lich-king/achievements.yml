@@ -1,0 +1,10 @@
+name: "Achievements"
+groups:
+
+- name: "Pet Battles"
+  things:
+    - 4475 # Webbers (Family Battler of Northrend)
+
+- name: "Instances"
+  things:
+    - 1635 # K'ute (Raiding With Leashes III)
