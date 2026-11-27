@@ -1,0 +1,300 @@
+name: "Night Fae"
+groups:
+
+- name: "Soulshapes"
+  things:
+
+    - name: "Alpaca"
+      itemId: 187882
+      questId: 65010
+
+    - name: "Ardenmoth"
+      itemId: 182165
+      questId: 62422
+
+    - name: "Bat"
+      itemId: 189977
+      questId: 65509
+
+    - name: "Boar"
+      itemId: 187905
+      questId: 65025
+
+    - name: "Brutosaur"
+      itemId: 189980
+      questId: 65510
+
+    - name: "Cervid"
+      itemId: 190337
+      questId: 65640
+
+    - name: "Cloud Serpent"
+      itemId: 187904
+      questId: 65024
+
+    - name: "Cobra"
+      itemId: 182167
+      questId: 64651
+
+    - name: "Crane"
+      itemId: 182168
+      questId: 62424
+
+    - name: "Direhorn"
+      itemId: 185051
+      questId: 63607
+
+    - name: "Dragonhawk"
+      itemId: 189971
+      questId: 65504
+
+    - name: "Eagle"
+      itemId: 187901
+      questId: 65021
+
+    - name: "Elekk"
+      itemId: 189975
+      questId: 65507
+
+    - name: "Equine"
+      itemId: 182172
+      questId: 62428
+
+    - name: "Goat"
+      itemId: 187880
+      questId: 65008
+
+    - name: "Gryphon"
+      itemId: 182170
+      questId: 62426
+
+    - name: "Gulper"
+      itemId: 181314
+      questId: 62421
+
+    - name: "Hippo"
+      itemId: 185052
+      questId: 63608
+
+    - name: "Hippogryph"
+      itemId: 182171
+      questId: 62427
+
+    - name: "Hyena"
+      itemId: 182173
+      questId: 64650
+
+    - name: "Jormungar"
+      itemId: 187903
+      questId: 65023
+
+    - name: "Kodo"
+      itemId: 185053
+      questId: 63609
+
+    - name: "Leonine"
+      itemId: 182174
+      questId: 62429
+
+    - name: "Lupine"
+      itemId: 182182
+      questId: 62438
+
+    - name: "Mammoth"
+      itemId: 185054
+      questId: 63610
+
+    - name: "Moose"
+      itemId: 182175
+      questId: 62430
+
+    - name: "Owl"
+      itemId: 187906
+      questId: 65026
+
+    - name: "Owlcat"
+      itemId: 182177
+      questId: 62432
+
+    - name: "Ram"
+      itemId: 187881
+      questId: 65009
+
+    - name: "Raptor"
+      itemId: 182178
+      questId: 62433
+
+    - name: "Ray"
+      itemId: 189973
+      questId: 65506
+
+    - name: "Runestag"
+      itemId: 182179
+      questId: 62434
+
+    - name: "Saurolisk"
+      itemId: 185049
+      questId: 63605
+
+    - name: "Scorpid"
+      itemId: 189972
+      questId: 65505
+
+    - name: "Shadowstalker"
+      itemId: 182176
+      questId: 62431
+
+    - name: "Shoveltusk"
+      itemId: 185048
+      questId: 63604
+
+    - name: "Shrieker"
+      itemId: 182185
+      questId: 62436
+
+    - name: "Silithid"
+      itemId: 189982
+      questId: 65512
+
+    - name: "Snapper"
+      itemId: 181313
+      questId: 62420
+
+    - name: "Spider"
+      itemId: 185050
+      questId: 63606
+
+    - name: "Sporebat"
+      itemId: 187902
+      questId: 65022
+
+    - name: "Stag"
+      itemId: 182180
+      questId: 62435
+
+    - name: "Tallstrider"
+      itemId: 189976
+      questId: 65508
+
+    - name: "Tiger"
+      itemId: 182181
+      questId: 62437
+
+    - name: "Ursine"
+      itemId: 182166
+      questId: 62423
+
+    - name: "Veilwing"
+      itemId: 182169
+      questId: 62425
+
+    # //[0, 'item/0'], // Vulpin
+
+    - name: "Wolfhawk"
+      itemId: 182183
+      questId: 62439
+
+    - name: "Wyvern"
+      itemId: 182184
+      questId: 62440
+
+    - name: "Yak"
+      itemId: 185047
+      questId: 63603
+
+
+
+- name: "Critter Shapes"
+  things:
+
+    - name: "Armadillo"
+      itemId: 189986
+      questId: 65514
+
+    - name: "Bee"
+      itemId: 189990
+      questId: 65518
+
+    - name: "Bunny"
+      itemId: 187858
+      questId: 64984
+
+    - name: "Cat"
+      itemId: 187819
+      questId: 64961
+
+    - name: "Cat (Well Fed)"
+      itemId: 155858
+      questId: 64982
+
+    - name: "Chicken"
+      itemId: 187813
+      questId: 64941
+
+    - name: "Choofa/Squirrel"
+      itemId: 182671
+      questId: 64939
+
+    - name: "Corgi"
+      itemId: 158149
+      questId: 64938
+
+    - name: "Cricket"
+      itemId: 187871
+      questId: 64990
+
+    - name: "Frog"
+      itemId: 187877
+      questId: 64994
+
+    - name: "Gromit"
+      itemId: 189983
+      questId: 65513
+
+    - name: "Otter"
+      itemId: 187818
+      questId: 64959
+
+    - name: "Penguin"
+      itemId: 189989
+      questId: 65517
+
+    - name: "Pig"
+      itemId: 189987
+      questId: 65515
+
+    - name: "Porcupine"
+      itemId: 187870
+      questId: 64989
+
+    - name: "Prairie Dog"
+      itemId: 187873
+      questId: 64992
+
+    - name: "Rat"
+      itemId: 187859
+      questId: 64985
+
+    - name: "Saurid"
+      itemId: 187878
+      questId: 64995
+
+    - name: "Saurolisk Hatchling"
+      itemId: 187876
+      questId: 64993
+
+    - name: "Sheep"
+      itemId: 189988
+      questId: 65516
+
+    - name: "Snail"
+      itemId: 189991
+      questId: 65519
+
+    - name: "Snake"
+      itemId: 187862
+      questId: 64988
+
+    - name: "Turkey"
+      itemId: 189705
+      questId: 65467
