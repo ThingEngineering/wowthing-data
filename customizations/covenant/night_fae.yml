@@ -204,7 +204,7 @@ groups:
 
 
 
-- name: "Critter Shapes"
+- name: "Crittershapes"
   things:
 
     - name: "Armadillo"
@@ -219,7 +219,7 @@ groups:
       itemId: 187858
       questId: 64984
 
-    - name: "Cat"
+    - name: "Cat (Slim)"
       itemId: 187819
       questId: 64961
 
