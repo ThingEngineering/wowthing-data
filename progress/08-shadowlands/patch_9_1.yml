@@ -1,0 +1,74 @@
+name: "[9.1] Korthia"
+groups:
+
+- name: "Skip"
+  icon: "item/139592" # Smoky Boots
+  iconText: "Skip"
+  lookup: none
+  type: quest
+  data:
+    0:
+      - name: "Korthia"
+        id: 63902 # Good News, Everyone!
+
+- name: "Korthia Campaign"
+  icon: achievement/14961 # Chains of Domination
+  iconText: "Korth"
+  lookup: none
+  type: questline
+  data:
+    0:
+      - id: 1219 # Battle of Ardenweald
+      - id: 1225 # Maw Walkers
+      - id: 1234 # Focusing the Eye
+      - id: 1222 # The Last Sigil
+      - id: 1224 # An Army of Bone and Steel
+      - id: 1220 # The Unseen Guests
+      - id: 1221 # The Power of Night
+      - id: 1218 # A New Path
+      - id: 1248 # What Lies Ahead
+
+- name: "Archivists"
+  icon: achievement/15069 # The Archivist's Codex
+  iconText: "Arch"
+  lookup: none
+  type: quest
+  data:
+    0:
+      - id: 63732 # Interrupt the Interrogations
+      - id: 63733 # Carving Out a Path
+      - id: 63734 # The Sundered Staff
+      - id: 63736 # An Infusion of Anima
+      - id: 63740 # Consulting the Experts
+      - id: 63739 # Hope Ascending
+      - id: 63737 # Finding One's True Purpose
+
+      - id: 63738 # Establishing the Archive
+        description: "Unlocks Archivist Roh-Suir"
+
+- name: "Korthia Upgrades"
+  icon: item/187138 # Research Report: First Alloys
+  iconText: "Up"
+  type: quest
+  data:
+    0:
+    - name: "Rank 5 gear upgrades"
+      id: 64300 # Research Report: Adaptive Alloys
+
+    - name: "Rank 6 gear upgrades"
+      id: 64303 # Research Report: First Alloys
+
+    - name: "+50% rep from relics"
+      id: 64367 # Treatise: Bonds of Stygia in Mortals
+
+    - name: "-75% Stygia loss from deaths"
+      id: 64828 # Treatise: Bonds of Stygia in Mortals
+
+    - name: "Anima from daily/world quests"
+      id: 64027 # Treatise: The Study of Anima and Harnessing Every Drop
+
+    - name: "Rep from daily/world quests"
+      id: 64366 # Treatise: Relics Abound in the Shadowlands
+
+    - name: "Stygia from Korthia/Maw stuff"
+      id: 64307 # Treatise: Recognizing Stygia and its Uses

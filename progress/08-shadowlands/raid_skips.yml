@@ -8,15 +8,13 @@ groups:
   type: raidSkip
   data:
     normal:
-    - name: "slSepulcher1Normal"
+    - id: 65764
 
     heroic:
-    - name: "slSepulcher1Heroic"
+    - id: 65763
 
     mythic:
-    - name: "slSepulcher1Mythic"
-
-- name: separator
+    - id: 65762
 
 - name: "Sanctum of Domination"
   icon: "achievement/15126" # Sanctum of Domination
@@ -24,15 +22,13 @@ groups:
   type: raidSkip
   data:
     normal:
-    - name: "slSanctum1Normal"
+    - id: 64597
 
     heroic:
-    - name: "slSanctum1Heroic"
+    - id: 64598
 
     mythic:
-    - name: "slSanctum1Mythic"
-
-- name: separator
+    - id: 64599
 
 - name: "Castle Nathria"
   icon: "achievement/14715" # Castle Nathria
@@ -40,10 +36,10 @@ groups:
   type: raidSkip
   data:
     normal:
-    - name: "slNathria1Normal"
+    - id: 62054
 
     heroic:
-    - name: "slNathria1Heroic"
+    - id: 62055
 
     mythic:
-    - name: "slNathria1Mythic"
+    - id: 62056

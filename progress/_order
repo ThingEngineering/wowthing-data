@@ -28,6 +28,8 @@
     09-dragonflight/raid_skips.yml
 
 08-shadowlands/_.yml
+    08-shadowlands/patch_9_2.yml
+    08-shadowlands/patch_9_1.yml
     08-shadowlands/zone_quests.yml
     08-shadowlands/covenant_story.yml
     08-shadowlands/covenant_upgrades.yml
