@@ -1,6 +1,7 @@
 tags:
   - "expansion:9"
   - "expansion:dragonflight"
+  - "event:turbulent-timeways"
 
 things:
   - id: 255019
@@ -14,7 +15,7 @@ things:
 
     groups:
       - name: "DF TW - Misc"
-        range: 13
+        range: 14
         sortKey: "z-tw-09-0"
 
       - name: "DF TW - Dragonriding"
@@ -39,9 +40,17 @@ things:
 
     contents:
 
+      # Mounts
+
       - id: 210140 # Black-Furred Bakar [mount]
         costs:
           1166: 5000
+
+      - id: 192778 # Liquid Hot Magma Slug [mount]
+        costs:
+          1166: 5000
+
+      # Mounts (shared)
 
       - id: 257513 # Bronze Aquilon Harness [mount]
         costs:
@@ -63,11 +72,11 @@ things:
         costs:
           1166: 5000
 
-      - id: 192778 # Liquid Hot Magma Slug [mount]
+      - id: 205208 # Sandy Shalewing [mount]
         costs:
           1166: 5000
-
-      - id: 205208 # Sandy Shalewing [mount]
+      
+      - id: 258884 # Spawn of Vyranoth [mount]
         costs:
           1166: 5000
 
@@ -75,9 +84,13 @@ things:
         costs:
           1166: 5000
 
+      # Pets
+
       - id: 260885 # Shadowflame Remnant [pet]
         costs:
           1166: 2200
+
+      # Toys
 
       - id: 259899 # Ashen Horn of the Fallen Keeper [toy]
         costs:

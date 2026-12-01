@@ -216,6 +216,8 @@ timewalking.yml
     02-wrath-of-the-lich-king/timewalking.yml Wrath of the Lich King
     01-the-burning-crusade/timewalking.yml Burning Crusade
     00-classic/timewalking.yml Classic
+    -
+    turbulent_timeways.yml
 
 world-events/_world_events.yml
     world-events/brewfest.yml

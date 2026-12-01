@@ -1,6 +1,7 @@
 tags:
   - "expansion:8"
   - "expansion:shadowlands"
+  - "event:turbulent-timeways"
 
 things:
   - id: 252687
@@ -14,7 +15,7 @@ things:
 
     groups:
       - name: "SL TW - Misc"
-        range: 11
+        range: 13
         sortKey: "z-tw-08-0"
 
       - name: "SL TW - Armor"
@@ -30,6 +31,19 @@ things:
         sortKey: "z-tw-08-5"
 
     contents:
+
+      # Mounts
+
+      - id: 258515 # Crimson Lupine [mount]
+        costs:
+          1166: 5000
+
+      - id: 259463 # Snowpaw Glimmerfur Prowler [mount]
+        costs:
+          1166: 5000
+
+      # Mounts (shared)
+
       - id: 257513 # Bronze Aquilon Harness [mount]
         costs:
           1166: 5000
@@ -42,29 +56,33 @@ things:
         costs:
           1166: 5000
 
-      - id: 258515 # Crimson Lupine [mount]
+      - id: 257511 # Bronze Wilderling Harness [mount]
         costs:
           1166: 5000
 
-      - id: 259463 # Snowpaw Glimmerfur Prowler [mount]
+      - id: 238739 # Chrono Corsair [mount]
         costs:
           1166: 5000
 
-      - id: 238739 # Chrono Corsair [mount][shared]
+      - id: 205208 # Sandy Shalewing [mount]
+        costs:
+          1166: 5000
+      
+      - id: 258884 # Spawn of Vyranoth [mount]
         costs:
           1166: 5000
 
-      - id: 205208 # Sandy Shalewing [mount][shared]
+      - id: 232624 # Timely Buzzbee [mount]
         costs:
           1166: 5000
 
-      - id: 232624 # Timely Buzzbee [mount][shared]
-        costs:
-          1166: 5000
+      # Pets
 
       - id: 254876 # P.O.S.T. Assistant [pet]
         costs:
           1166: 2200
+
+      # Toys
 
       - id: 256881 # Steward's Bauble [toy]
         costs:

@@ -1,6 +1,7 @@
 tags:
   - "expansion:1"
   - "expansion:the-burning-crusade"
+  - "event:turbulent-timeways"
 
 things:
   - id: 98685
@@ -14,7 +15,7 @@ things:
 
     groups:
       - name: "TBC TW - Misc"
-        range: 8
+        range: 16
         sortKey: "z-tw-01-0"
 
       - name: "TBC TW - Ensembles"
@@ -34,6 +35,7 @@ things:
         sortKey: "z-tw-01-5"
 
     contents:
+
       # Mounts
 
       - id: 224399 # Reins of the Amani Hunting Bear
@@ -41,6 +43,40 @@ things:
           1166: 5000
 
       - id: 129923 # Reins of the Eclipse Dragonhawk
+        costs:
+          1166: 5000
+
+      # Mounts (shared)
+
+      - id: 257513 # Bronze Aquilon Harness [mount]
+        costs:
+          1166: 5000
+
+      - id: 257514 # Bronze Corpsefly Harness [mount]
+        costs:
+          1166: 5000
+
+      - id: 257516 # Bronze Gravewing Harness [mount]
+        costs:
+          1166: 5000
+
+      - id: 257511 # Bronze Wilderling Harness [mount]
+        costs:
+          1166: 5000
+
+      - id: 238739 # Chrono Corsair [mount]
+        costs:
+          1166: 5000
+
+      - id: 205208 # Sandy Shalewing [mount]
+        costs:
+          1166: 5000
+      
+      - id: 258884 # Spawn of Vyranoth [mount]
+        costs:
+          1166: 5000
+
+      - id: 232624 # Timely Buzzbee [mount]
         costs:
           1166: 5000
 

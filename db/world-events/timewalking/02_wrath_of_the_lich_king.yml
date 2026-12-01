@@ -1,6 +1,7 @@
 tags:
   - "expansion:2"
   - "expansion:wrath-of-the-lich-king"
+  - "event:turbulent-timeways"
 
 things:
   - id: 98690
@@ -14,7 +15,7 @@ things:
 
     groups:
       - name: "WotLK TW - Misc"
-        range: 13
+        range: 14
         sortKey: "z-tw-02-0"
 
       - name: "WotLK TW - Ensembles"
@@ -63,6 +64,10 @@ things:
           1166: 5000
 
       - id: 205208 # Sandy Shalewing [mount]
+        costs:
+          1166: 5000
+      
+      - id: 258884 # Spawn of Vyranoth [mount]
         costs:
           1166: 5000
 

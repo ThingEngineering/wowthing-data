@@ -1,6 +1,7 @@
 tags:
   - "expansion:3"
   - "expansion:cataclysm"
+  - "event:turbulent-timeways"
 
 things:
   - id: 101759
@@ -16,7 +17,7 @@ things:
 
     groups:
       - name: "Cata TW - Misc"
-        range: 10
+        range: 11
         sortKey: "z-tw-03-00"
 
       - name: "Cata TW - Recipes"
@@ -65,6 +66,10 @@ things:
           1166: 5000
 
       - id: 205208 # Sandy Shalewing [mount]
+        costs:
+          1166: 5000
+      
+      - id: 258884 # Spawn of Vyranoth [mount]
         costs:
           1166: 5000
 

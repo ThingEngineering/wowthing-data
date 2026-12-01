@@ -1,6 +1,7 @@
 tags:
   - "expansion:4"
   - "expansion:mists-of-pandaria"
+  - "event:turbulent-timeways"
 
 things:
   - id: 118828
@@ -14,7 +15,7 @@ things:
 
     groups:
       - name: "MoP TW - Misc"
-        range: 7
+        range: 14
         sortKey: "z-tw-04-0"
 
       - name: "MoP TW - Armor"
@@ -30,17 +31,48 @@ things:
         sortKey: "z-tw-04-5"
 
     contents:
+
       # Mounts
 
       - id: 234740 # Copper-Maned Quilen Reins
         costs:
           1166: 5000
 
-      - id: 205208 # Sandy Shalewing
+      - id: 87775 # Yu'lei, Daughter of Jade
         costs:
           1166: 5000
 
-      - id: 87775 # Yu'lei, Daughter of Jade
+      # Mounts (shared)
+
+      - id: 257513 # Bronze Aquilon Harness [mount]
+        costs:
+          1166: 5000
+
+      - id: 257514 # Bronze Corpsefly Harness [mount]
+        costs:
+          1166: 5000
+
+      - id: 257516 # Bronze Gravewing Harness [mount]
+        costs:
+          1166: 5000
+
+      - id: 257511 # Bronze Wilderling Harness [mount]
+        costs:
+          1166: 5000
+
+      - id: 238739 # Chrono Corsair [mount]
+        costs:
+          1166: 5000
+
+      - id: 205208 # Sandy Shalewing [mount]
+        costs:
+          1166: 5000
+      
+      - id: 258884 # Spawn of Vyranoth [mount]
+        costs:
+          1166: 5000
+
+      - id: 232624 # Timely Buzzbee [mount]
         costs:
           1166: 5000
 

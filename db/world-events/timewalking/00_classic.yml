@@ -1,6 +1,7 @@
 tags:
   - "expansion:0"
   - "expansion:classic"
+  - "event:turbulent-timeways"
 
 things:
   - id: 234555
@@ -15,7 +16,7 @@ things:
 
     groups:
       - name: "Classic TW - Misc"
-        range: 12
+        range: 13
         sortKey: "z-tw-00-00"
 
       - name: "Classic TW - Armor"
@@ -64,6 +65,10 @@ things:
           1166: 5000
 
       - id: 205208 # Sandy Shalewing [mount]
+        costs:
+          1166: 5000
+      
+      - id: 258884 # Spawn of Vyranoth [mount]
         costs:
           1166: 5000
 
