@@ -1,0 +1,155 @@
+things:
+  - type: vendor
+    name: "2026-12"
+    id: 1202612
+
+    groups:
+      - name: "2026-12"
+        range: -1
+        sortKey: "tp-7400" # (100-YY)(12-MM)
+
+    contents:
+
+      - id: 248994 # Kalu'ak Crest-Horn [mount]
+        costs:
+          2032: 500
+
+      - id: 250105 # Whaletested Crest-Horn [mount]
+        costs:
+          2032: 500
+
+      - id: 229366 # Brrrgl [pet]
+        costs:
+          2032: 250
+
+      - id: 252200 # Bundled-Up Bob [pet]
+        costs:
+          2032: 250
+
+      - id: 252199 # Festive Eve [pet]
+        costs:
+          2032: 250
+
+      - id: 284016 # Ensemble: Ice-Walker's Guise of the Wight
+        costs:
+          2032: 700
+
+      - id: 249736 # Ensemble: The Noble's Winter Collection
+        costs:
+          2032: 600
+
+      - id: 249745 # Ensemble: The Seafarer's Winter Collection
+        costs:
+          2032: 600
+
+      - id: 257971 # Ensemble: Sorcerer's Azure Garb
+        costs:
+          2032: 100
+
+      - id: 257978 # Ensemble: Sorcerer's Camo Garb
+        costs:
+          2032: 100
+
+      - id: 279429 # Azure Gloomcap [head]
+        costs:
+          2032: 50
+
+      - id: 279434 # Camo Gloomcap [head]
+        costs:
+          2032: 50
+
+      - id: 252741 # Camo Winter Toque [head]
+        costs:
+          2032: 50
+
+      - id: 274621 # Gunslinger's Azure Lid [head]
+        costs:
+          2032: 50
+
+      - id: 274626 # Gunslinger's Camo Lid [head]
+        costs:
+          2032: 50
+
+      - id: 262856 # Azure Dunecloth Vest [chest]
+        costs:
+          2032: 35
+
+      - id: 262861 # Camo Dunecloth Vest [chest]
+        costs:
+          2032: 35
+
+      - id: 262838 # Azure Dunecloth Belt [waist]
+        costs:
+          2032: 30
+
+      - id: 262843 # Camo Dunecloth Belt [waist]
+        costs:
+          2032: 30
+
+      - id: 262820 # Azure Dunecloth Skirt [legs]
+        costs:
+          2032: 35
+
+      - id: 262825 # Camo Dunecloth Skirt [legs]
+        costs:
+          2032: 35
+
+      - id: 274051 # Bandit's Azure Highboot [feet]
+        costs:
+          2032: 40
+
+      - id: 274056 # Bandit's Camo Highboot [feet]
+        costs:
+          2032: 40
+
+      - id: 282571 # Ice Walker's Frost Scepter [1h mace]
+        costs:
+          2032: 165
+
+      - id: 248733 # Frozen Dirk of the Ice Queen [dagger]
+        costs:
+          2032: 170
+
+      - id: 248736 # Ominous Dirk of the Ice Queen [dagger]
+        costs:
+          2032: 170
+
+      - id: 248912 # Frozen Warglaives of the North [warglaive]
+        costs:
+          2032: 175
+
+      - id: 248915 # Ominous Iceglaives of the North [warglaive]
+        costs:
+          2032: 175
+
+      - id: 248827 # Frozen Great Axe of the Frostwolf [2h axe]
+        costs:
+          2032: 260
+
+      - id: 248830 # Ominous Edge of the Frostwolf [2h axe]
+        costs:
+          2032: 260
+
+      - id: 282563 # Ice Walker's Bell-Scythe [polearm]
+        costs:
+          2032: 165
+
+      - id: 285956 # Ice Walker's Bell-Crook [stave]
+        costs:
+          2032: 165
+
+      - id: 282641 # Ice Walker's Hide Piercer [bow]
+        costs:
+          2032: 165
+
+      - id: 248812 # Frozen Wand of the Ice Queen [wand]
+        costs:
+          2032: 170
+
+      - id: 248818 # Ominous Wand of the Ice Queen [wand]
+        costs:
+          2032: 170
+
+      - id: 282273 # Ice Walker's Frost Fetish [off-hand]
+        costs:
+          2032: 165
