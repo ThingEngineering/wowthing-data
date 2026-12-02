@@ -7,6 +7,9 @@ things:
       here: # eastern_plaguelands
         - 43.2 19.8
 
+    tags:
+      - "pet-battle-dungeon"
+
     contents:
 
       - id: 169678 # Ziggy [pet]
