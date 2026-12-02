@@ -1,0 +1,551 @@
+tags:
+  - "event:talebound"
+
+things:
+  - id: 5000001
+    type: "vendor"
+    name: "Talebound Store"
+
+    groups:
+      - name: "Mounts"
+        sortKey: "talebound-1"
+        range: 10
+
+      - name: "Pets"
+        sortKey: "talebound-2"
+        range: 5
+
+      - name: "Decor"
+        sortKey: "talebound-3"
+        range: 20
+      
+      - name: "Ensembles"
+        sortKey: "talebound-4"
+        range: 34
+      
+      - name: "Armor"
+        sortKey: "talebound-5"
+        range: 9
+
+      - name: "Weapons - Rare"
+        sortKey: "talebound-8"
+        range: 24
+      
+      - name: "Weapons - Uncommon"
+        sortKey: "talebound-9"
+        range: -1
+
+    contents:
+
+      # Mount
+
+      - id: 275255 # Shadowbound Storybook [mount]
+        costs:
+          3361: 4000
+
+      - id: 243597 # Faith-Cursed Courser [mount]
+        costs: &costs-3k
+          3361: 3000
+
+      - id: 235554 # Lost Mare of the Maddening Faire [mount]
+        costs: *costs-3k
+
+      - id: 235659 # Night Court Courier [mount]
+        costs: *costs-3k
+
+      - id: 223284 # The Watcher in the Waves [mount]
+        costs: *costs-3k
+
+      - id: 268362 # Ambermill Traveler's Rouncey [mount]
+        costs: &costs-2k
+          3361: 2000
+
+      - id: 282272 # Autumn Dream Jumper [mount]
+        costs: *costs-2k
+
+      - id: 238900 # Enchanted Woodland Wanderer [mount]
+        costs: *costs-2k
+
+      - id: 282278 # Shadowpaw Wood Watcher [mount]
+        costs: *costs-2k
+
+      - id: 282271 # Stone-Carved Crusher [mount]
+        costs: *costs-2k
+
+      # Pets
+
+      - id: 277270 # Bewitching Familiar [pet]
+        costs: *costs-2k
+
+      - id: 284094 # Hex-Cursed Manifestation [pet]
+        costs: *costs-2k
+
+      - id: 283378 # Inquisitor's Messenger [pet]
+        costs: *costs-2k
+
+      - id: 283375 # Slayer's Faithful Tracker [pet]
+        costs: *costs-2k
+
+      - id: 284103 # Zyg'ee [pet]
+        costs: *costs-2k
+
+      # Decor
+
+      - id: 287902 # Drust-Carved Rune Marker [decor]
+        costs:
+          3361: 200
+
+      - id: 287904 # Drust-Carved Rune Pillar [decor]
+        costs:
+          3361: 500
+
+      - id: 288745 # Eldritch Looking Glass [decor]
+        costs:
+          3361: 500
+
+      - id: 288751 # Fae Looking Glass [decor]
+        costs:
+          3361: 500
+
+      - id: 287983 # Heartsbane Hex Catcher [decor]
+        costs:
+          3361: 500
+
+      - id: 287915 # Heartsbane Hex Etchings [decor]
+        costs:
+          3361: 500
+
+      - id: 287913 # Heartsbane Hex Markings [decor]
+        costs:
+          3361: 500
+
+      - id: 287900 # Heartsbane Hex Scar [decor]
+        costs:
+          3361: 500
+
+      - id: 287917 # Heartsbane Runestone Ring [decor]
+        costs:
+          3361: 500
+
+      - id: 287981 # Heartsbane Waxlight [decor]
+        costs:
+          3361: 200
+
+      - id: 287906 # Heartsbane Wicker Effigy [decor]
+        costs:
+          3361: 800
+
+      - id: 288749 # Hexed Looking Glass [decor]
+        costs:
+          3361: 500
+
+      - id: 281596 # Ominous Ritual Wall Scroll [decor]
+        costs:
+          3361: 500
+
+                # rawdecor(15295, {	-- Quillgrave Arcanist's Alembic [decor]
+                #   cost = { { "c", BOUND_SILVER, 800 } },
+                # }),
+                # rawdecor(15254, {	-- Quillgrave Craftsman's Workmill [decor]
+                #   cost = { { "c", BOUND_SILVER, 800 } },
+                # }),
+                # rawdecor(21103, {	-- Quillgrave Outfitter's Loom [decor]
+                #   cost = { { "c", BOUND_SILVER, 800 } },
+                # }),
+                # rawdecor(15296, {	-- Quillgrave Scribe's Gemstation [decor]
+                #   cost = { { "c", BOUND_SILVER, 800 } },
+                # }),
+                # rawdecor(20937, {	-- Quillgrave Storyteller's Lectern [decor]
+                #   cost = { { "c", BOUND_SILVER, 800 } },
+                # }),
+                # rawdecor(15294, {	-- Quillgrave Talebound Shadowtome [decor]
+                #   cost = { { "c", BOUND_SILVER, 1000 } },
+                # }),
+
+      - id: 288747 # Sanguine Looking Glass [decor]
+        costs:
+          3361: 500
+
+      - id: 287862 # Sealight Sconce [decor]
+        costs:
+          3361: 200
+
+      - id: 288733 # Storyteller's Cursed Looking Glass [decor]
+        costs:
+          3361: 500
+
+      - id: 288740 # Storyteller's Looking Glass [decor]
+        costs:
+          3361: 500
+
+      - id: 287908 # Tidesage's Left Copper Mascaron [decor]
+        costs:
+          3361: 300
+
+      - id: 287910 # Tidesage's Right Copper Mascaron [decor]
+        costs:
+          3361: 300
+
+      - id: 272134 # Watchman's Iron Torch [decor]
+        costs:
+          3361: 200
+
+      # Ensembles - Epic
+
+      - id: 281078 # Ensemble: Witch Hunter's Forest Attire
+        costs:
+          3361: 4000
+
+      - id: 281096 # Ensemble: Witch Hunter's Ivory Attire
+        costs:
+          3361: 4000
+
+      - id: 281069 # Ensemble: Witch Hunter's Shadow Attire
+        costs:
+          3361: 4000
+
+      - id: 244227 # Ensemble: Faith-Cursed Vestments
+        costs:
+          3361: 3000
+
+      # Ensembles - Rare
+
+      - id: 284007 # Ensemble: Wood Haunter's Guise of the Wight
+        costs:
+          3361: 3000
+
+      - id: 248953 # Ensemble: Expedition's Saltstained Finery
+        costs:
+          3361: 2500
+
+      - id: 235592 # Ensemble: Forest Dweller's Muddied Attire
+        costs:
+          3361: 2500
+
+      - id: 282299 # Ensemble: Stoic Watchman's Regalia
+        costs:
+          3361: 2500
+
+      - id: 235229 # Ensemble: Ornaments of the Night Court Butterfly
+        costs:
+          3361: 1500
+
+      - id: 282298 # Ensemble: Dockside Smuggler's Attire
+        costs:
+          3361: 1000
+
+      - id: 282296 # Ensemble: Drustvar Smuggler's Attire
+        costs:
+          3361: 1000
+
+      - id: 282297 # Ensemble: Seabound Smuggler's Attire
+        costs:
+          3361: 1000
+
+      # Ensembles - Uncommon
+
+      - id: 286198 # Ensemble: Cursed Wood-Haunt's Mask Gallery
+        costs:
+          3361: 2000
+
+      - id: 286197 # Ensemble: Traveler's Colorful Mantle Collection
+        costs:
+          3361: 2000
+
+      - id: 268452 # Ensemble: Ambermill Traveler's Attire
+        costs:
+          3361: 1000
+
+      - id: 286199 # Ensemble: Noble's Literary Caps
+        costs:
+          3361: 1000
+
+      - id: 282330 # Ensemble: Outfitter's Autumn Attire
+        costs:
+          3361: 1000
+
+      - id: 282334 # Ensemble: Outfitter's Blush-Grey Attire
+        costs:
+          3361: 1000
+
+      - id: 282331 # Ensemble: Outfitter's Formal Attire
+        costs:
+          3361: 1000
+
+      - id: 282332 # Ensemble: Outfitter's Navy Attire
+        costs:
+          3361: 1000
+
+      - id: 282333 # Ensemble: Outfitter's Oak Attire
+        costs:
+          3361: 1000
+
+      - id: 282335 # Ensemble: Outfitter's Wine-Charred Attire
+        costs:
+          3361: 1000
+
+      - id: 286164 # Ensemble: Traveler's Charcoal Commonwear
+        costs:
+          3361: 1000
+
+      - id: 286165 # Ensemble: Traveler's Velvet Commonwear
+        costs:
+          3361: 1000
+
+      - id: 286166 # Ensemble: Villager's Linen Commonwear
+        costs:
+          3361: 1000
+
+      - id: 286167 # Ensemble: Villager's Woolen Commonwear
+        costs:
+          3361: 1000
+
+      - id: 230172 # Ensemble: Prowler's Lively Headgear
+        costs:
+          3361: 700
+
+      - id: 230178 # Ensemble: Prowler's Plum Headgear
+        costs:
+          3361: 700
+
+      - id: 281521 # Ensemble: Traveler's Dusk Headgear
+        costs:
+          3361: 700
+
+      - id: 281519 # Ensemble: Traveler's Forest Headgear
+        costs:
+          3361: 700
+
+      - id: 281523 # Ensemble: Traveler's Ivory Headgear
+        costs:
+          3361: 700
+
+      - id: 281522 # Ensemble: Traveler's Oaken Headgear
+        costs:
+          3361: 700
+
+      - id: 281520 # Ensemble: Traveler's Sanguine Headgear
+        costs:
+          3361: 700
+
+      - id: 281518 # Ensemble: Traveler's Shadow Headgear
+        costs:
+          3361: 700
+
+      # Armor
+
+      - id: 282413 # Blood-Spattered Ritual Cap [head]
+        costs:
+          3361: 1000
+
+      - id: 235340 # Mad Raven-Witch Mask [head]
+        costs:
+          3361: 1000
+
+      - id: 282412 # Slayer's Ashen Cap [head]
+        costs:
+          3361: 1000
+
+      - id: 287097 # Alchemist's Research Kit [back]
+        costs:
+          3361: 1500
+
+      - id: 242524 # Blood-Cursed Ritual Cauldron [back]
+        costs:
+          3361: 1000
+
+      - id: 230041 # Prowler's Lively Shoulder Cape [back]
+        costs:
+          3361: 600
+
+      - id: 230047 # Prowler's Plum Shoulder Cape [back]
+        costs:
+          3361: 600
+
+      - id: 234601 # Wings of the Fae Courier [back]
+        costs:
+          3361: 1000
+
+      - id: 287098 # Witch-Scribe's Haunted Scroll [back]
+        costs:
+          3361: 1500
+
+      # Weapons - Rare
+
+      - id: 248677 # Expedition's Saltstained Cleaver [1h axe]
+        costs:
+          3361: 1000
+
+      - id: 213063 # Greenseer's Tulip Edge [1h axe]
+        costs:
+          3361: 1000
+
+      - id: 234727 # Mad Faire Fool's Cleaver [1h axe]
+        costs:
+          3361: 1000
+
+      - id: 235271 # Fae Courier's Gavel [1h mace]
+        costs:
+          3361: 1000
+
+      - id: 248678 # Expedition's Saltstained Cutlass [1h sword]
+        costs:
+          3361: 1000
+
+      - id: 235292 # Fae Courier's Sword [1h sword]
+        costs:
+          3361: 1000
+
+      - id: 236628 # Wicker-Sage's Rune Slasher [1h sword]
+        costs:
+          3361: 1000
+
+      - id: 213066 # Greenseer's Thorn Spike [dagger]
+        costs:
+          3361: 1000
+
+      - id: 234572 # Mad Faire Fool's Blade [dagger]
+        costs:
+          3361: 1000
+
+      - id: 237177 # Wicker-Sage's Rune Claw [fist]
+        costs:
+          3361: 1000
+
+      - id: 248679 # Expedition's Saltstained Greatsword [2h sword]
+        costs:
+          3361: 1000
+
+      - id: 238957 # Wicker-Sage's Rune Blade [2h sword]
+        costs:
+          3361: 1000
+
+      - id: 235400 # Fae Courier's Polearm [polearm]
+        costs:
+          3361: 1000
+
+      - id: 213069 # Greenseer's Rose Spear [polearm]
+        costs:
+          3361: 1000
+
+      - id: 248676 # Expedition's Saltstained Stave [stave]
+        costs:
+          3361: 1000
+
+      - id: 213072 # Greenseer's Poppy Spire [stave]
+        costs:
+          3361: 1000
+
+      - id: 236403 # Wicker-Sage's Rune Crook [stave]
+        costs:
+          3361: 1000
+
+      - id: 235654 # Fae Courier's Longbow [bow]
+        costs:
+          3361: 1000
+
+      - id: 213077 # Greenseer's Bow-quet [bow]
+        costs:
+          3361: 1000
+
+      - id: 248675 # Expedition's Saltstained Blunderbuss [gun]
+        costs:
+          3361: 1000
+
+      - id: 281495 # Slayer's Monster Blaster [gun]
+        costs:
+          3361: 1000
+
+      - id: 235296 # Fae Courier's Wand [wand]
+        costs:
+          3361: 1000
+
+      - id: 235640 # Mad Faire's Fool's Die [off-hand]
+        costs:
+          3361: 1000
+
+      - id: 237181 # Wicker-Sage's Rune Fetish [off-hand]
+        costs:
+          3361: 1000
+
+      # Weapons - Uncommon
+
+      - id: 282379 # Abandoned Builder's Hatchet [1h axe]
+        costs:
+          3361: 700
+
+      - id: 282378 # Fallen Executioner's Axe [1h axe]
+        costs:
+          3361: 700
+
+      - id: 282375 # Forgotten Craftsman's Workmace [1h mace]
+        costs:
+          3361: 700
+
+      - id: 282344 # Fallen Defender's Shortsword [1h sword]
+        costs:
+          3361: 700
+
+      - id: 282351 # Fallen Hunter's Kukri [1h sword]
+        costs:
+          3361: 700
+
+      - id: 282345 # Forgotten Butcher's Crudeblade [1h sword]
+        costs:
+          3361: 700
+
+      - id: 282352 # Lost Ritualist's Curved Edge [1h sword]
+        costs:
+          3361: 700
+
+      - id: 282372 # Abandoned Veteran's Bootknife [dagger]
+        costs:
+          3361: 700
+
+      - id: 282373 # Lost Witch's Bloodletter [dagger]
+        costs:
+          3361: 700
+
+      - id: 282377 # Fallen Cultist's Blood-Glaive [warglaive]
+        costs:
+          3361: 700
+
+      - id: 282339 # Lost Woodsman's Axe [2h axe]
+        costs:
+          3361: 700
+
+      - id: 234609 # Redcap's Garden Trowel [2h axe]
+        costs:
+          3361: 1000
+
+      - id: 282374 # Abandoned Soldier's Warmaul [2h mace]
+        costs:
+          3361: 700
+
+      - id: 282342 # Abandoned Headsman's Blade [2h sword]
+        costs:
+          3361: 700
+
+      - id: 282341 # Forgotten Protector's Claymore [2h sword]
+        costs:
+          3361: 700
+
+      - id: 282353 # Forgotten Wanderer's Crook [stave]
+        costs:
+          3361: 700
+
+      - id: 282356 # Lost Greenseer's Reedstick [stave]
+        costs:
+          3361: 700
+
+      - id: 282381 # Abandoned Poacher's Shortbow [bow]
+        costs:
+          3361: 700
+
+      - id: 282405 # Lost Wood-Witch's Focus [off-hand]
+        costs:
+          3361: 700
+
+      - id: 282383 # Fallen Guardsman's Buckler [shield]
+        costs:
+          3361: 700
