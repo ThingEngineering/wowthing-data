@@ -62,6 +62,14 @@ things:
         costs:
           2032: 50
 
+      - id: 270280 # Crown of Azure Springflowers [head]
+        costs:
+          2032: 50
+
+      - id: 270286 # Crown of Camo Springflowers [head]
+        costs:
+          2032: 50
+
       - id: 274621 # Gunslinger's Azure Lid [head]
         costs:
           2032: 50
