@@ -20,17 +20,21 @@ things:
         range: 14
         sortKey: "z-tw-07-0"
 
-      - name: "BfA TW - Ensembles"
+      - name: "BfA TW - Decor"
         range: 4
         sortKey: "z-tw-07-1"
 
+      - name: "BfA TW - Ensembles"
+        range: 4
+        sortKey: "z-tw-07-2"
+
       - name: "BfA TW - Armor"
         range: 12
-        sortKey: "z-tw-07-2"
+        sortKey: "z-tw-07-3"
 
       - name: "BfA TW - $$$ Armor"
         range: 1
-        sortKey: "z-tw-07-3"
+        sortKey: "z-tw-07-8"
 
       - name: "BfA TW - Weapons"
         range: 13
@@ -38,7 +42,7 @@ things:
 
       - name: "BfA TW - $$$ Weapons"
         range: -1
-        sortKey: "z-tw-07-5"
+        sortKey: "z-tw-07-9"
 
     contents:
 
@@ -106,7 +110,23 @@ things:
         costs:
           1166: 1000
 
-      # 0
+      # Decor
+
+      - id: 287736 # Eternal Palace Library Pillar
+        costs:
+          1166: 150
+
+      - id: 287720 # Azsh'ari Treasure Chest
+        costs:
+          1166: 60
+
+      - id: 287739 # Coralvine Nazjatari Lamppost
+        costs:
+          1166: 60
+
+      - id: 287734 # Eternal Palace Serving Platter
+        costs:
+          1166: 60
 
       # Ensembles
 
