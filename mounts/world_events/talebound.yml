@@ -1,0 +1,15 @@
+name: "Talebound"
+groups:
+
+- name: "Vendor"
+  things:
+    - 2927 # Ambermill Traveler's Rouncey
+    - 3135 # Autumn Dream Jumper
+    - 2521 # Enchanted Woodland Wanderer
+    - 2581 # Faith-Cursed Courser
+    - 2481 # Lost Mare of the Maddening Faire
+    - 2494 # Night Court Courier
+    - 3000 # Shadowbound Storybook
+    - 3136 # Shadowpaw Wood Watcher
+    - 3134 # Stone-Carved Crusher
+    - 2187 # The Watcher in the Waves

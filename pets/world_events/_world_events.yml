@@ -99,3 +99,11 @@ groups:
 - name: "Secrets of Azeroth"
   things:
     - 4263 # Tobias
+
+- name: "Talebound"
+  things:
+    - 5114 # Bewitching Familiar
+    - 5170 # Hex-Cursed Manifestation
+    - 5169 # Inquisitor's Messenger
+    - 5168 # Slayer's Faithful Tracker
+    - 5171 # Zyg'ee
