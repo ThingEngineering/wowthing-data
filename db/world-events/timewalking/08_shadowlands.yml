@@ -18,6 +18,10 @@ things:
         range: 13
         sortKey: "z-tw-08-0"
 
+      - name: "SL TW - Decor"
+        range: 4
+        sortKey: "z-tw-08-1"
+
       - name: "SL TW - Armor"
         range: 13
         sortKey: "z-tw-08-2"
@@ -91,6 +95,24 @@ things:
       - id: 256893 # Wretched Dredger's Brand [toy]
         costs:
           1166: 750
+
+      # Decor
+
+      - id: 287741 # Kyrian Aspirant's Training Dummy [decor]
+        costs:
+          1166: 150
+
+      - id: 287743 # Maldraxxian Necrolord Arch [decor]
+        costs:
+          1166: 150
+
+      - id: 287747 # Anima-Infused Venthyr Lamppost [decor]
+        costs:
+          1166: 60
+
+      - id: 287745 # Runed Night Fae Font [decor]
+        costs:
+          1166: 60
 
       # Armor
 
