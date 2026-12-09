@@ -31,10 +31,6 @@ groups:
 
 - name: Vendor
   things:
-  - 1303 # Chi-Chi, Hatchling of Chi-Ji
-  - 1266 # Xu-Fu, Cub of Xuen
-  - 1304 # Yu'la, Broodling of Yu'lon
-  - 1305 # Zao, Calfling of Niuzao
   - 2017 # Infinite Hatchling (Timeless Isle - Mistweaver Xia)
   - 2018 # Paradox Spirit (Timeless Isle - Mistweaver Xia)
   - 1350 # Sky Lantern - Timeless Isle

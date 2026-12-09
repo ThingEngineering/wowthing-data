@@ -1,6 +1,13 @@
 name: Challenge Dungeons
 groups:
 
+- name: "Celestial Tournament"
+  things:
+  - 1303 # Chi-Chi, Hatchling of Chi-Ji
+  - 1266 # Xu-Fu, Cub of Xuen
+  - 1304 # Yu'la, Broodling of Yu'lon
+  - 1305 # Zao, Calfling of Niuzao
+
 - name: Blackrock Depths
   things:
   - 2868 # Experiment 13 (Vendor)
