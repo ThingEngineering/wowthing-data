@@ -8,7 +8,7 @@ groups:
   type: quest
   data:
     alliance:
-      - id: 46728 # Kul Tirans don't get this one?
+      - id: 46728 51341 # Kul Tiran hack
         name: "The Nation of Kul Tiras"
       
       - id: 51341
@@ -24,7 +24,7 @@ groups:
         name: "The Old Knight"
 
     horde:
-      - id: 50769
+      - id: 50769 46957 # Zandalari Troll hack
         name: "The Stormwind Extraction"
         description: "Skip by talking to Nathanos after meeting the team"
       
