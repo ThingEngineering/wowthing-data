@@ -17,7 +17,7 @@ things:
 
       - name: "Decor"
         sortKey: "talebound-3"
-        range: 20
+        range: 26
       
       - name: "Ensembles"
         sortKey: "talebound-4"
@@ -91,9 +91,39 @@ things:
 
       # Decor
 
-      - id: 287902 # Drust-Carved Rune Marker [decor]
+      - id: 15294 # Quillgrave Talebound Shadowtome [decor]
+        type: "decor"
         costs:
-          3361: 200
+          3361: 1000
+
+      - id: 287906 # Heartsbane Wicker Effigy [decor]
+        costs:
+          3361: 800
+
+      - id: 15295 # Quillgrave Arcanist's Alembic [decor]
+        type: "decor"
+        costs:
+          3361: 800
+
+      - id: 15254 # Quillgrave Craftsman's Workmill [decor]
+        type: "decor"
+        costs:
+          3361: 800
+
+      - id: 21103 # Quillgrave Outfitter's Loom [decor]
+        type: "decor"
+        costs:
+          3361: 800
+
+      - id: 15296 # Quillgrave Scribe's Gemstation [decor]
+        type: "decor"
+        costs:
+          3361: 800
+
+      - id: 20937 # Quillgrave Storyteller's Lectern [decor]
+        type: "decor"
+        costs:
+          3361: 800
 
       - id: 287904 # Drust-Carved Rune Pillar [decor]
         costs:
@@ -127,14 +157,6 @@ things:
         costs:
           3361: 500
 
-      - id: 287981 # Heartsbane Waxlight [decor]
-        costs:
-          3361: 200
-
-      - id: 287906 # Heartsbane Wicker Effigy [decor]
-        costs:
-          3361: 800
-
       - id: 288749 # Hexed Looking Glass [decor]
         costs:
           3361: 500
@@ -143,32 +165,9 @@ things:
         costs:
           3361: 500
 
-                # rawdecor(15295, {	-- Quillgrave Arcanist's Alembic [decor]
-                #   cost = { { "c", BOUND_SILVER, 800 } },
-                # }),
-                # rawdecor(15254, {	-- Quillgrave Craftsman's Workmill [decor]
-                #   cost = { { "c", BOUND_SILVER, 800 } },
-                # }),
-                # rawdecor(21103, {	-- Quillgrave Outfitter's Loom [decor]
-                #   cost = { { "c", BOUND_SILVER, 800 } },
-                # }),
-                # rawdecor(15296, {	-- Quillgrave Scribe's Gemstation [decor]
-                #   cost = { { "c", BOUND_SILVER, 800 } },
-                # }),
-                # rawdecor(20937, {	-- Quillgrave Storyteller's Lectern [decor]
-                #   cost = { { "c", BOUND_SILVER, 800 } },
-                # }),
-                # rawdecor(15294, {	-- Quillgrave Talebound Shadowtome [decor]
-                #   cost = { { "c", BOUND_SILVER, 1000 } },
-                # }),
-
       - id: 288747 # Sanguine Looking Glass [decor]
         costs:
           3361: 500
-
-      - id: 287862 # Sealight Sconce [decor]
-        costs:
-          3361: 200
 
       - id: 288733 # Storyteller's Cursed Looking Glass [decor]
         costs:
@@ -185,6 +184,18 @@ things:
       - id: 287910 # Tidesage's Right Copper Mascaron [decor]
         costs:
           3361: 300
+
+      - id: 287902 # Drust-Carved Rune Marker [decor]
+        costs:
+          3361: 200
+
+      - id: 287981 # Heartsbane Waxlight [decor]
+        costs:
+          3361: 200
+
+      - id: 287862 # Sealight Sconce [decor]
+        costs:
+          3361: 200
 
       - id: 272134 # Watchman's Iron Torch [decor]
         costs:
