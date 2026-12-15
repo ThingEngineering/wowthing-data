@@ -7,16 +7,16 @@ groups:
 
 - name: Achievements
   things:
-  - 267 # Violet Proto-Drake (world events)
+    - 267 # Violet Proto-Drake (world events)
 
 - name: Anniversary
   things:
-  - 293 # Illidari Dragonhawk
-  - 1798 # Azure Worldchiller
-  - 1943 # Incognitro, the Indecipherable Felcycle
-  - 2261 # Coldflame Tempest
-  - 1292 1285 # Stormpike Battle Ram/Frostwolf Snarler (Alterac Valley of Olde)
-  - 1285 1292 # ^ reversed
+    - 293 # Illidari Dragonhawk
+    - 1798 # Azure Worldchiller
+    - 1943 # Incognitro, the Indecipherable Felcycle
+    - 2261 # Coldflame Tempest
+    - 1292 1285 # Stormpike Battle Ram/Frostwolf Snarler (Alterac Valley of Olde)
+    - 1285 1292 # ^ reversed
   
 - name: Brewfest
   things:
@@ -26,28 +26,30 @@ groups:
 
 - name: Darkmoon Faire
   things:
-  - 434 # Darkmoon Dancing Bear (Darkmoon Faire Vendor)
-  - 962 # Darkmoon Dirigible (Darkmoon Faire)
-  - 855 # Darkwater Skate (Darkmoon Faire Vendor)
-  - 429 # Swift Forest Strider
+    - 434 # Darkmoon Dancing Bear (Darkmoon Faire Vendor)
+    - 962 # Darkmoon Dirigible (Darkmoon Faire)
+    - 855 # Darkwater Skate (Darkmoon Faire Vendor)
+    - 429 # Swift Forest Strider
 
 - name: Dastardly Duos
   things:
-  - 2531 # Tyrannotort
+    - 2531 # Tyrannotort
 
 - name: Feast of Winter Veil
   things:
-  - 769 # Minion of Grumpus
+    - 769 # Minion of Grumpus
+    - 3172 # Winterrrgl's Pine-Powered Candy Cane Contraption
 
 - name: Greedy Emissaries
   things:
-  - 2605 # Inarius' Charger
+    - 2605 # Inarius' Charger
 
 - name: Love is in the Air
   things:
     - 352 # Big Love Rocket (Love is in the Air)
     - 1941 # Heartseeker Mana Ray
     - 2328 # Love Witch's Sweeper
+    - 2492 # Spring Butterfly
     - 431 # Swift Lovebird (Love is in the Air)
 
 - name: "Lunar Festival"
@@ -60,8 +62,8 @@ groups:
 
 - name: Noblegarden
   things:
-  - 2023 # Noble Flying Carpet
-  - 430 # Swift Springstrider
+    - 2023 # Noble Flying Carpet
+    - 430 # Swift Springstrider
 
 - name: "Plunderstorm"
   things:

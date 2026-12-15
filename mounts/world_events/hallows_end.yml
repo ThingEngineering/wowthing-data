@@ -3,4 +3,5 @@ groups:
 
 - name: Headless Horseman
   things:
-  - 219 # Headless Horseman's Mount
+    - 219 # Headless Horseman's Mount
+    - 2623 # The Headless Horseman's Ghoulish Charger

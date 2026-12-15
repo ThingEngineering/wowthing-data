@@ -1,19 +1,7 @@
 name: "Trading Post"
 groups:
 
-- name: "Bonus Reward"
-  things:
-    - 1577 # Ash'adar, Harbringer of Dawn (February 2023)
-    - 1582 # Savage Green Battle Turtle (May 2023)
-    - 1575 # Quawks (June 2023)
-    - 1744 # Grotto Netherwing Drake (July 2023)
-    - 1574 # Crusty Crawler (September 2023)
-    - 1799 # Eve's Ghastly Rider (October 2023)
-    - 2238 # Plunderlord's Golden Crocolisk (2024-09)
-    - 1550 # Depthstalker (2024-10)
-    - 2975 # Bilgewater X-TREME Firework Rocket (2026-07)
-
-- name: "Trading Post"
+- name: "2023"
   things:
     - 376 # Celestial Steed (February 2023)
     - 1573 # Magenta Cloud Serpent (April 2023)
@@ -29,6 +17,9 @@ groups:
     - 440 # Spectral Gryphon (November 2023)
     - 441 # Spectral Wind Rider (November 2023)
     - 1841 # Crimson Glimmerfur (December 2023)
+
+- name: "2024"
+  things:
     - 1586 # Armored Golden Pterrordax (January 2024)
     - 1942 # Jeweled Copper Scarab (January 2024)
     - 382 # X-53 Touring Rocket (February 2024)
@@ -45,12 +36,18 @@ groups:
     - 2198 # Kor'kron Warsaber (August 2024)
     - 2239 # Keg Leg's Radiant Crocolisk (September 2024)
     - 2249 # Hand of Reshkigaal (2024-10)
+    - 1958 # Twilight Sky Prowler (2024-12)
+
+- name: "2025"
+  things:
     - 2036 # Brilliant Sunburst Peafowl (2025-01)
     - 2241 # Plunderlord's Weathered Crocolisk (2025-01)
     - 2347 # Savage Alabaster Battle Turtle (2025-01)
     - 2489 # Pearlescent Butterfly (2025-03)
     - 2491 # Ruby Butterfly (2025-03)
+    - 2488 # Shimmermist Free Runner (2025-03)
     - 1824 # Brown-Furred Spiky Bakar (2025-04?)
+    - 2495 # Emerald Snail (2025-04)
     - 2520 # Spring Harvesthog (2025-05)
     - 2524 # Coldflame Cormaera (2025-06)
     - 2504 # Spotted Black Riding Goat (2025-06)
@@ -61,81 +58,99 @@ groups:
     - 2628 # Cinder-Plumed Highland Gryphon (2025-09)
     - 2630 # Ornery Breezestrider (2025-09)
     - 2625 # The Headless Horseman's Hallowed Charger (2025-10)
+    - 2699 # Prized Turkey (2025-11)
+    - 2645 # Kalu'ak Crest-Horn (2025-12)
+    - 1957 # Soaring Sky Fox (2025-12)
+
+- name: "2026"
+  things:
     - 2823 # Savage Crimson Battle Turtle (2026-01)
+    - 2825 # Cloudborn Razorwing (2026-02)
+    - 2329 # Silvermoon Sweeper (2026-02)
+    - 2853 # Comfy Silvermoon Flying Quilt (2026-03)
+    - 2833 # Arboreal Pseudoshell (2026-04)
+    - 2845 # Vicious Snapvine (2026-04)
+    - 2929 # Gilneas Loyalist's Rouncey (2026-05)
+    - 2928 # Pyrewood Rebel's Rouncey (2026-05)
+    - 2940 # Dusk-Painted Sun Roc (2026-06)
+    - 2941 # Flame-Painted Sun Roc (2026-06)
     - 2973 # Blackwater X-TREME Firework Rocket (2026-07)
     - 2994 # Badlands Buzzard (2026-08)
+    - 3103 # Crested Aqua Leafmimic (2026-09)
+    - 3104 # Crested Verdant Leafmimic (2026-09)
+    - 2652 # Bilebound Ur'zul (2026-10)
+    - 532 # Ghastly Charger (2026-10)
+    - 2698 # Aubergine Warturkey (2026-11)
+    - 2696 # Highlands Gobbler (2026-11)
+    - 3141 # Hot Motocross Bunmover 4400 (2026-11)
+    - 2645 # Kalu'ak Crest-Horn (2026-12)
+    - 2649 # Whaletested Crest-Horn (2026-12)
+
+- name: "Bonus Reward"
+  things:
+    - 1577 # Ash'adar, Harbringer of Dawn (February 2023)
+    - 1582 # Savage Green Battle Turtle (May 2023)
+    - 1575 # Quawks (June 2023)
+    - 1744 # Grotto Netherwing Drake (July 2023)
+    - 1574 # Crusty Crawler (September 2023)
+    - 1799 # Eve's Ghastly Rider (October 2023)
+    - 2238 # Plunderlord's Golden Crocolisk (2024-09)
+    - 1550 # Depthstalker (2024-10)
+    - 2527 # Molten Cormaera (2025-06)
+    - 2575 # Grandmaster's Prophetic Board (2025-08)
+    - 2627 # High Shaman's Aerie Gryphon (2025-09)
+    - 2621 # Legion-Forged Elekk (2025-10)
+    - 1945 # Jeweled Sapphire Scarab (2025-12)
+    - 2852 # Comfy Bel'ameth Flying Quilt (2026-03)
+    - 2975 # Bilgewater X-TREME Firework Rocket (2026-07)
+    - 3102 # Crested Ember Leafmimic (2026-09)
+    - 3142 # Hot Motocross Bunmover 4600 (2026-11)
 
 - name: "Unavailable"
   things:
     - 1583 # Armored Siege Kodo
     - 1595 # Cerulean Marsh Hopper
     - 1579 # Coral-Stalker Waveray
-    - 2495 # Emerald Snail
     - 799 # Molten Flarecore
-    - 2488 # Shimmermist Free Runner
-    - 1958 # Twilight Sky Prowler
-    - 2492 # Spring Butterfly
     - 2482 # Lively Darkmoon Charger
     - 2483 # Violet Darkmoon Charger
     - 2484 # Snowy Darkmoon Charger
-    - 2527 # Molten Cormaera
     - 2528 # Lavaborn Cormaera
     - 2522 # Winter Harvesthog
     - 2523 # Autumn Harvesthog
     - 2526 # Felborn Cormaera
     - 2572 # Banshee's Chilling Charger
-    - 2575 # Grandmaster's Prophetic Board
     - 2576 # Grandmaster's Deep Board
     - 2578 # Grandmaster's Smokey Board
     - 2618 # Thunder-ridged Elekk
     - 2619 # Cinder-seared Elekk
     - 2620 # Void-Razed Elekk
-    - 2621 # Legion Forged Elekk
     - 2622 # The Headless Horseman's Chilling Charger
-    - 2623 # The Headless Horseman's Ghoulish Charger
     - 2624 # The Headless Horseman's Burning Charger
     - 2626 # Adorned Northeron Gryphon
-    - 2627 # High Shaman's Aerie Gryphon
     - 2629 # Emberwing Sky Guide
-    - 2652 # Bilebound Ur'zul
-    - 2696 # Highlands Gobbler
     - 2697 # Quirky Turkey
-    - 2698 # Murky Turkey
-    - 2699 # Prized Turkey
-    - 2645 # Kalu'ak Crest-Horn
-    - 2649 # Sharktested Crest-Horn
     - 2650 # Floestrider Crest-Horn
     - 2651 # Cragstepper Crest-Horn
-    - 1945 # Jeweled Sapphire Scarab
-    - 2825 # Cloudborn Razorwing
-    - 2833 # Arboreal Pseudoshell
     - 2834 # Cabbage Pseudoshell
     - 2835 # Lavender Pseudoshell
     - 2836 # Accented Pseudoshell
-    - 2845 # Vicious Snapvine
     - 2846 # Ferocious Snapvine
     - 2847 # Blooded Snapvine
     - 2848 # Savage Snapvine
     - 2850 # Fluffy Comfy Flying Quilt
     - 2851 # Gruffy Comfy Flying Quilt
-    - 2852 # Comfy Bel'ameth Flying Quilt
-    - 2853 # Comfy Silvermoon Flying Quilt
     - 2926 # Gilnean Iron Charger
-    - 2928 # Pyrewood Rebel's Rouncey
-    - 2929 # Gilneas Loyalist's Rouncey
     - 2939 # [PH] Giant Eagle Sunwalker Mount Blue
-    - 2940 # Dusk-Painted Sun Roc
-    - 2941 # Flame-Painted Sun Roc
     - 2942 # [PH] Giant Eagle Sunwalker Mount White
     - 2974 # Green Rocket Mount [PH]
     - 2976 # Pink Rocket Mount [PH]
     - 2992 # [PH] Horse with Hat
     - 3070 # Whoofle Bramblewing
-    - 3102 # Crested Ember Leafmimic
-    - 3103 # Crested Aqua Leafmimic
-    - 3104 # Crested Verdant Leafmimic
     - 3105 # Crested Violet Leafmimic
     - 3138 # Hot Motocross Bunmover 4000
     - 3139 # Hot Motocross Bunmover 4200
-    - 3141 # Hot Motocross Bunmover 4400
-    - 3142 # Hot Motocross Bunmover 4600
+    - 3161 # Attuned Ancient Stegodon
+    - 3162 # Crackling Ancient Stegodon
+    - 3163 # Rumbling Jungle Stegodon
+    - 3164 # Thundering Primal Stegodon

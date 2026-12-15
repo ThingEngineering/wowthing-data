@@ -6,6 +6,7 @@ groups:
     - 1532 # Soaring Spelltome
     - 2518 # Chrono Corsair (Master of the Turbulent Timeways III)
     - 2806 # Spawn of Vyranoth (Master of the Turbulent Timeways V)
+    - 3175 # Markeet of the Infinite (Master of the Turbulent Timeways VI)
 
 - name: Misc
   things:
