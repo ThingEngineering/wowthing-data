@@ -1,0 +1,126 @@
+things:
+  - id: 277026
+    type: "vendor"
+    name: "T.J. Jinglepocket"
+    note: "Winter Veil Decor Vendor"
+
+    locations:
+      "00-classic/ironforge":
+        - 33.4 67.3 alliance
+
+    contents: &contents
+
+      - id: 288629 # Ensemble: Red-and-Greench Sweatsuit
+        costs:
+          1264162: 40
+
+      - id: 287058 # Wearable Winter Veil Wreath [subclass=5 back]
+        costs:
+          1264162: 25
+
+      - id: 265636 # Sparsely Decorated Winter Veil Pine Tree [decor]
+        costs:
+          0: 500 # Gold
+
+      - id: 288014 # Gilded Red Wrapped Gift [decor]
+        costs:
+          0: 200 # Gold
+
+      - id: 288003 # Large White Winter Veil Gift [decor]
+        costs:
+          0: 200 # Gold
+
+      - id: 288019 # Small Green Wrapped Gift [decor]
+        costs:
+          0: 200 # Gold
+
+      - id: 288005 # Stitched Winter Veil Stocking [decor]
+        costs:
+          0: 200 # Gold
+
+      - id: 287997 # Strand of Winter Veil Lights [decor]
+        costs:
+          0: 200 # Gold
+
+      - id: 288499 # Festive Red Candle [decor]
+        costs:
+          0: 100 # Gold
+
+      - id: 287995 # Gift Bow [decor]
+        costs:
+          0: 100 # Gold
+
+      - id: 288048 # Ornate Winter Sled [decor]
+        costs:
+          1264162: 75
+
+      - id: 288000 # Long Strand of Winter Veil Lights [decor]
+        costs:
+          1264162: 40
+
+      - id: 265635 # Pristine Winter Veil Pine Tree [decor]
+        costs:
+          1264162: 40
+
+      - id: 265637 # Star-Touched Winter Veil Pine Tree [decor]
+        costs:
+          1264162: 40
+
+      - id: 288044 # Candy Cane Rope Line [decor]
+        costs:
+          1264162: 20
+
+      - id: 288042 # Candy Cane Rope Pole [decor]
+        costs:
+          1264162: 20
+
+      - id: 288050 # Winter Veil Wreath [decor]
+        costs:
+          1264162: 20
+
+      - id: 288057 # Gilded Black Gift Box [decor]
+        costs:
+          1264162: 10
+
+      - id: 288055 # Gilded Black Wrapped Gift [decor]
+        costs:
+          1264162: 10
+
+      - id: 288012 # Large Red Winter Veil Gift [decor]
+        costs:
+          1264162: 10
+
+      - id: 288059 # Purple Gift Bow [decor]
+        costs:
+          1264162: 10
+
+      - id: 288007 # Small Candy Cane [decor]
+        costs:
+          1264162: 10
+
+      - id: 288010 # Small Green Winter Veil Gift [decor]
+        costs:
+          1264162: 10
+
+      - id: 288017 # Small Red Winter Veil Gift [decor]
+        costs:
+          1264162: 10
+
+      - id: 288046 # Striped Winter Veil Stocking [decor]
+        costs:
+          1264162: 10
+
+      - id: 288063 # Winter Veil Mistletoe [decor]
+        costs:
+          1264162: 10
+
+  - id: 277030
+    type: "vendor"
+    name: "Max Copperpinch"
+    note: "Winter Veil Decor Vendor"
+
+    locations:
+      "00-classic/orgrimmar":
+        - 52.8 77.5 horde
+
+    contents: *contents

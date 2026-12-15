@@ -5,14 +5,12 @@ things:
 
     contents:
 
-      # Illusions
-      - id: 118572 # Illusion: Flames of Ragnaros [illusion]
-      - id: 128649 # Illusion: Winter's Grasp [illusion]
+      # Mounts
 
-      # Mount things
-      - id: 210432 # Highland Drake: Winter Veil Armor
+      - id: 287092 # Winterrrgl's Pine-Powered Candy Cane Contraption
 
       # Pets
+
       - id: 54436 # Blue Clockwork Rocket Bot [pet]
       - id: 34425 # Clockwork Rocket Bot [pet]
       - id: 232531 # Grunch [pet]
@@ -21,6 +19,7 @@ things:
       - id: 178533 # Shaking Pet Carrier (Jingles) [pet]
       
       # Toys
+
       - id: 54343 # Blue Crashin' Thrashin' Racer Controller [toy]
       - id: 108632 # Crashin' Thrashin' Flamer Controller [toy]
       - id: 104318 # Crashin' Thrashin' Flyer Controller [toy]
@@ -59,6 +58,13 @@ things:
       - id: 210656 # Winter Veil Socks [toy]
       - id: 178530 # Wreath-A-Rang [toy]
       - id: 116691 # Zhevra Lounge Cusion [toy]
+
+      # Illusions
+      - id: 118572 # Illusion: Flames of Ragnaros [illusion]
+      - id: 128649 # Illusion: Winter's Grasp [illusion]
+
+      # Mount things
+      - id: 210432 # Highland Drake: Winter Veil Armor
 
       # Transmog
       - id: 143898 # Miniature Winter Veil Tree (Level 1 - Cosmetic)
