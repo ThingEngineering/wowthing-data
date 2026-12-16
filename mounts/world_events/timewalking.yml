@@ -59,9 +59,9 @@ groups:
 
 - name: "Shadowlands"
   things:
-    - 1374 # Bonecleaver's Skullboar
+    # - 1374 # Bonecleaver's Skullboar
     - 2804 # Crimson Lupine
-    - 2803 # Skypaw Glimmerfur
+    # - 2803 # Skypaw Glimmerfur
     - 2815 # Snowpaw Glimmerfur Prowler
 
 - name: "Dragonflight"
