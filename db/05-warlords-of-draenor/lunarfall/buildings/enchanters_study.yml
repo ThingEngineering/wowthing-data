@@ -16,6 +16,14 @@ things:
 
     contents:
 
+      - id: 284602 # Ayada's Candillusions [decor]
+        costs:
+          1119293: 3
+
+      - id: 285174 # Ayada's Enchanted Worktable [decor]
+        costs:
+          1119293: 3
+
       # 0
 
       # - id: 118441 # Vintage Enchanting Recipe
