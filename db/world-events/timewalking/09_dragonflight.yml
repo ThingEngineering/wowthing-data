@@ -31,8 +31,12 @@ things:
         sortKey: "z-tw-09-3"
 
       - name: "DF TW - Armor"
-        range: 10
+        range: 8
         sortKey: "z-tw-09-4"
+
+      - name: "DF TW - $$$ Armor"
+        range: 2
+        sortKey: "z-tw-09-8"
 
       - name: "DF TW - Weapons"
         range: 10
@@ -196,14 +200,6 @@ things:
 
       # Armor
 
-      - id: 260920 # Emergency Landing Kit [subclass=5 back]
-        costs:
-          1166: 600
-
-      - id: 260919 # Scavenger's Banner [subclass=5 back]
-        costs:
-          1166: 600
-
       - id: 262379 # Chronomental Halfgloves [cloth hands]
         costs:
           1166: 25
@@ -235,6 +231,16 @@ things:
       - id: 262385 # Nokhud Reaver Legplates [plate legs]
         costs:
           1166: 25
+
+      # $$$ Armor
+
+      - id: 260920 # Emergency Landing Kit [subclass=5 back]
+        costs:
+          1166: 600
+
+      - id: 260919 # Scavenger's Banner [subclass=5 back]
+        costs:
+          1166: 600
 
       # Weapons
 
