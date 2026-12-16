@@ -17,7 +17,8 @@ things:
       - id: 73797 # Lump of Coal (Lumpy) [pet]
       - id: 104317 # Rotten Helper Box (Rotten Little Helper) [pet]
       - id: 178533 # Shaking Pet Carrier (Jingles) [pet]
-      
+      - id: 245544 # Tiny Snow Buddy (2025) [pet]
+
       # Toys
 
       - id: 54343 # Blue Crashin' Thrashin' Racer Controller [toy]
@@ -36,11 +37,13 @@ things:
       - id: 162973 # Greatfather Winter's Hearthstone [toy]
       - id: 151343 # Hearthstation (A) [toy]
       - id: 151344 # Hearthstation (H) [toy]
+      - id: 243304 # Jubilant Snowman Costume (2025) [toy]
       - id: 208825 # Junior Timekeeper's Racing Belt [toy]
       - id: 46709 # MiniZep Controller [toy]
       - id: 116689 # Pineapple Lounge Cushion [toy]
       - id: 128776 # Red Wooden Sled [toy]
       - id: 187422 # Rockin' Rollin' Racer Customizer 19.9.3 [toy]
+      - id: 245580 # Rolling Snowball (2025) [toy]
       - id: 116690 # Safarai Lounge Cushion [toy]
       - id: 116456 # Scroll of Storytelling [toy]
       - id: 90888 # Special Edition Foot Ball [toy]

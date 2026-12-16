@@ -70,21 +70,19 @@ things:
       - id: 17724 # Pattern: Green Holiday Shirt [tailoring]
 
 
-  - id: 244906 # Gently Shaken Gift (2025)
+  - id: 286667 # Gently Shaken Gift (2026)
     type: "item"
     reset: "never"
 
     contents:
 
-      - id: 245580 # Rolling Snowball [toy]
+      - id: 286661 # Petite Snow Buddy [pet]
 
 
-  - id: 244908 # Winter Veil Gift (2025)
+  - id: 286668 # Winter Veil Gift (2026)
     type: "item"
     reset: "never"
 
     contents:
-
-      - id: 245544 # Tiny Snow Buddy [pet]
-
-      - id: 243304 # Jubilant Snowman Costume [toy]
+      
+      - id: 286660 # Throw Bow [toy]
