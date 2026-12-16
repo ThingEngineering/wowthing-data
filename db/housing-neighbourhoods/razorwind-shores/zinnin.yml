@@ -10,28 +10,6 @@ things:
 
     contents:
 
-      # 0
-
-      - id: 163132 # Bijou on the Beach
-        costs:
-          0: 3 # Gold
-
-      - id: 163136 # Grotto Punch
-        costs:
-          0: 3 # Gold
-
-      - id: 162551 # Jani Juice
-        costs:
-          0: 3 # Gold
-
-      - id: 162574 # Mojo'ito
-        costs:
-          0: 3 # Gold
-
-      - id: 163165 # Tiki Tumbler
-        costs:
-          0: 3 # Gold
-
       - id: 288021 # Admiralty Theater Curtains
         costs:
           3363: 15
