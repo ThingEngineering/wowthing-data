@@ -22,21 +22,25 @@ things:
         range: 4
         sortKey: "z-tw-09-1"
 
-      - name: "DF TW - Ensembles"
+      - name: "DF TW - Decor"
         range: 8
         sortKey: "z-tw-09-2"
 
-      - name: "DF TW - Armor"
-        range: 10
+      - name: "DF TW - Ensembles"
+        range: 8
         sortKey: "z-tw-09-3"
 
-      - name: "DF TW - Weapons"
+      - name: "DF TW - Armor"
         range: 10
         sortKey: "z-tw-09-4"
 
+      - name: "DF TW - Weapons"
+        range: 10
+        sortKey: "z-tw-09-5"
+
       - name: "DF TW - $$$ Weapons"
         range: -1
-        sortKey: "z-tw-09-5"
+        sortKey: "z-tw-09-9"
 
     contents:
 
@@ -121,6 +125,40 @@ things:
       - id: 207777 # Grotto Netherwing Drake: Yellow Scales
         costs:
           1166: 1000
+
+      # Decor
+
+      - id: 287751 # Gardens of Unity Arch [decor]
+        costs:
+          1166: 150
+
+      - id: 287749 # Valdrakken Walkway Arch [decor]
+        costs:
+          1166: 150
+
+      - id: 287726 # Decorative Black Dragon Egg [decor]
+        costs:
+          1166: 60
+
+      - id: 287732 # Decorative Blue Dragon Egg [decor]
+        costs:
+          1166: 60
+
+      - id: 287724 # Decorative Bronze Dragon Egg [decor]
+        costs:
+          1166: 60
+
+      - id: 287728 # Decorative Green Dragon Egg [decor]
+        costs:
+          1166: 60
+
+      - id: 287730 # Decorative Red Dragon Egg [decor]
+        costs:
+          1166: 60
+
+      - id: 287722 # Valdrakken Dragon Egg Cradle [decor]
+        costs:
+          1166: 60
 
       # 0
 
