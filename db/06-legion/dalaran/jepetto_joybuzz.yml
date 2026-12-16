@@ -1,0 +1,59 @@
+things:
+  - id: 96483
+    type: "vendor"
+    name: "Jepetto Joybuzz"
+    note: "Toymaker"
+
+    locations:
+      here: # unknown
+        - 43.9 46.6
+
+    contents:
+
+      - id: 95621 # Warbot Ignition Key [pet]
+        costs:
+          0: 400 # Gold
+
+      - id: 54343 # Blue Crashin' Thrashin' Racer Controller [toy]
+        costs:
+          0: 32 # Gold
+
+      - id: 129057 # Dalaran Disc [toy]
+        costs:
+          0: 80 # Gold
+
+      - id: 192099 # Earpieces of Tranquil Focus [toy]
+        costs:
+          0: 1 # Gold
+
+      - id: 104324 # Foot Ball [toy]
+        costs:
+          0: 32 # Gold
+
+      - id: 137663 # Soft Foam Sword [toy]
+        costs:
+          0: 40 # Gold
+
+      - id: 104323 # The Swineskin [toy]
+        costs:
+          0: 32 # Gold
+
+      - id: 54438 # Tiny Blue Ragdoll [toy]
+        costs:
+          0: 8 # Gold
+
+      - id: 54437 # Tiny Green Ragdoll [toy]
+        costs:
+          0: 16 # Gold
+
+      - id: 44606 # Toy Train Set [toy]
+        costs:
+          0: 200 # Gold
+
+      - id: 45057 # Wind-Up Train Wrecker [toy]
+        costs:
+          0: 200 # Gold
+
+      - id: 284860 # Dalaran Grand Chandelier [decor]
+        costs:
+          1220: 350

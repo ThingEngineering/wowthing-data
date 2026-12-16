@@ -1,0 +1,61 @@
+things:
+  - id: 252969
+    type: "vendor"
+    name: "Jocenna"
+    note: "Decor Specialist"
+
+    locations:
+      here: # suramar
+        - 49.6 62.8
+
+    contents:
+
+      - id: 245448 # "Night on the Jeweled Estate" Painting
+        costs:
+          0: 1000 # Gold
+          1220: 500
+        requirements:
+          - "reputation 1859 exalted"
+
+      - id: 284640 # Suramar Arclight Planter
+        costs:
+          0: 700 # Gold
+          1220: 300
+
+      - id: 284642 # Suramar Banquet Platter
+        costs:
+          0: 500 # Gold
+          1220: 250
+
+      - id: 284638 # Levitating Suramar Candlelight Lantern
+        costs:
+          0: 300 # Gold
+          1220: 200
+
+      - id: 247914 # Covered Ornate Suramar Table
+        costs:
+          1220: 200
+
+      - id: 247917 # Covered Small Suramar Table
+        costs:
+          1220: 150
+
+      - id: 247843 # Deluxe Suramar Sleeper
+        costs:
+          1220: 400
+
+      - id: 245558 # Elaborate Suramar Window
+        costs:
+          1220: 150
+
+      - id: 247842 # Nightborne Merchant's Stall
+        costs:
+          1220: 200
+
+      - id: 247911 # Shal'dorei Seat
+        costs:
+          1220: 100
+
+      - id: 248009 # Suramar Window
+        costs:
+          1220: 150

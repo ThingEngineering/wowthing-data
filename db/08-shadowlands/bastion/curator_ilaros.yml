@@ -1,0 +1,97 @@
+things:
+  - id: 274668
+    type: "vendor"
+    name: "Curator Ilaros"
+    note: "Botanist & Decor Specialist"
+
+    locations:
+      here: # bastion
+        - 52.4 47
+
+    contents:
+
+      # 0
+
+      - id: 284548 # Ceremonial Kyrian Standard
+        costs:
+          1813: 200
+
+      - id: 284524 # Elysian Bulbflower
+        costs:
+          1813: 200
+
+      - id: 284510 # Elysian Heart-Lotus
+        costs:
+          1813: 500
+
+      - id: 284536 # Elysian Skyfrond
+        costs:
+          1813: 200
+
+      - id: 284520 # Hanging Elysian Skyvy
+        costs:
+          1813: 200
+
+      - id: 284542 # Kyrian Steward Effigy
+        costs:
+          1813: 300
+
+      - id: 284544 # Kyrian Waymarker
+        costs:
+          1813: 200
+
+      - id: 284460 # Kyrian Waymarker Plaque
+        costs:
+          1813: 200
+
+      - id: 284522 # Lush Elysian Bellflower Bush
+        costs:
+          1813: 500
+
+      - id: 284526 # Lush Elysian Lily
+        costs:
+          1813: 200
+
+      - id: 284508 # Lush Elysian Lotus
+        costs:
+          1813: 500
+
+      - id: 284540 # Narrow Kyrian Drapes
+        costs:
+          1813: 200
+
+      - id: 284532 # Radiant Elysian Water Lily
+        costs:
+          1813: 200
+
+      - id: 284546 # Runic Kyrian Reliquary
+        costs:
+          1813: 500
+
+      - id: 284514 # Sparse Elysian Pondweed
+        costs:
+          1813: 200
+
+      - id: 284512 # Verdant Elysian Crownblossom
+        costs:
+          1813: 500
+
+      - id: 284534 # Windswept Elysian Grass
+        costs:
+          1813: 200
+
+      - id: 284518 # Windswept Elysian Shrub
+        costs:
+          1813: 200
+
+      - id: 284516 # Windswept Elysian Skyplume
+        costs:
+          1813: 200
+
+      - id: 284528 # Windswept Elysian Willow
+        costs:
+          1813: 500
+
+      - id: 284530 # Winged Elysian Spiralbloom
+        costs:
+          1813: 200

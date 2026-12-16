@@ -1,0 +1,89 @@
+things:
+  - id: 274062
+    type: "vendor"
+    name: "Mumples"
+    note: "Botanist & Decor Specialist"
+
+    locations:
+      here: # revendreth
+        - 73 52.4
+
+    contents:
+
+      # 0
+
+      - id: 282681 # Brightburned Nathrian Clawbush
+        costs:
+          1813: 200
+
+      - id: 282683 # Brightburned Nathrian Root
+        costs:
+          1813: 200
+
+      - id: 282689 # Endmire Anima Blossom
+        costs:
+          1813: 200
+
+      - id: 282687 # Endmire Sinsticker Bush
+        costs:
+          1813: 200
+
+      - id: 282695 # Large Nathrian Bladebush
+        costs:
+          1813: 200
+
+      - id: 282665 # Large Nathrian Briar Root
+        costs:
+          1813: 200
+
+      - id: 282673 # Lonely Banewood Pine
+        costs:
+          1813: 500
+
+      - id: 282663 # Nathrian Forked Briar
+        costs:
+          1813: 200
+
+      - id: 282691 # Nathrian Fungal Rotcap
+        costs:
+          1813: 200
+
+      - id: 282669 # Nathrian Leafy Briar
+        costs:
+          1813: 200
+
+      - id: 282661 # Nathrian Reaching Briar
+        costs:
+          1813: 200
+
+      - id: 282697 # Nathrian Rubyroot Growth
+        costs:
+          1813: 200
+
+      - id: 282679 # Nathrian Sinstain Bush
+        costs:
+          1813: 200
+
+      - id: 282685 # Nathrian Sinstain Ivy Cluster
+        costs:
+          1813: 200
+
+      - id: 282677 # Nathrian Sinstain Oak
+        costs:
+          1813: 500
+
+      - id: 282671 # Nathrian Thicket Hedge
+        costs:
+          1813: 200
+
+      - id: 282693 # Pale Nathrian Rose
+        costs:
+          1813: 200
+
+      - id: 282667 # Small Nathrian Briar Root
+        costs:
+          1813: 200
+
+      - id: 282675 # Spherical Nathrian Topiary
+        costs:
+          1813: 500

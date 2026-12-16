@@ -1,0 +1,78 @@
+things:
+  - id: 175419
+    type: "vendor"
+    name: "Lunelle"
+    note: "Decor Specialist"
+
+    locations:
+      here: # unknown
+        - 46.4 55.4
+        - 46.4 56.2
+        - 46.4 56.6
+        - 46.6 55.4
+        - 46.6 56.2
+        - 46.6 56.6
+      here: # unknown
+        - 46.4 56.2
+        - 46.6 56.2
+        - 46.6 56.6
+
+    contents:
+
+      # 0
+
+      - id: 281670 # Anima-Infused Dreamcatcher
+        costs:
+          1813: 200
+
+      - id: 283267 # Celestial Grovebush
+        costs:
+          1813: 200
+
+      - id: 283341 # Dormant Wildseed
+        costs:
+          1813: 500
+
+      - id: 282714 # Fae Anima Wall Lantern
+        costs:
+          1813: 300
+
+      - id: 282327 # Fae Animashroom
+        costs:
+          1813: 500
+
+      - id: 283385 # Fae Animashroom Circle
+        costs:
+          1813: 500
+
+      - id: 283273 # Fae Moonbough Table
+        costs:
+          1813: 300
+
+      - id: 283379 # Hanging Wildgrove Ivy
+        costs:
+          1813: 200
+
+      - id: 283383 # Leaning Celestial Orchid
+        costs:
+          1813: 200
+
+      - id: 283381 # Lush Celestial Moonbough
+        costs:
+          1813: 500
+
+      - id: 283285 # Lush Wildgrove Fern
+        costs:
+          1813: 200
+
+      - id: 283262 # Restored Night Fae Sigil
+        costs:
+          1813: 500
+
+      - id: 283339 # Starseed Sapling
+        costs:
+          1813: 200
+
+      - id: 283281 # Wildgrove Leaf Pile
+        costs:
+          1813: 200

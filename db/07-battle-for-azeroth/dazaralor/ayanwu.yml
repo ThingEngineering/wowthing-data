@@ -1,0 +1,81 @@
+things:
+  - id: 276134
+    type: "vendor"
+    name: "Ayan'wu"
+    note: "Botanist & Decor Specialist"
+
+    locations:
+      here: # dazaralor
+        - 42.2 35.4
+
+    contents:
+
+      # 0
+
+      - id: 286388 # Flowering Zuldazar Palm
+        costs:
+          1560: 150
+
+      - id: 286381 # Grasping Zuldazar Rootvine
+        costs:
+          1560: 150
+
+      - id: 269528 # Growing Zuldazar Palm
+        costs:
+          1560: 150
+
+      - id: 286371 # Loa-Blessed Fan Palm
+        costs:
+          1560: 150
+
+      - id: 269527 # Mature Zuldazar Palm
+        costs:
+          1560: 150
+
+      - id: 286390 # Palm of Pa'ku
+        costs:
+          1560: 150
+
+      - id: 286379 # Spiraling Zuldazar Rootvine
+        costs:
+          1560: 150
+
+      - id: 286383 # Zanchuli Wall Moss
+        costs:
+          1560: 150
+
+      - id: 286375 # Zuldazar Ambush Vine
+        costs:
+          1560: 150
+
+      - id: 286377 # Zuldazar Banner Ivy
+        costs:
+          1560: 50
+
+      - id: 286373 # Zuldazar Bursting Blossom
+        costs:
+          1560: 50
+
+      - id: 286392 # Zuldazar Crestbloom
+        costs:
+          1560: 150
+
+      - id: 286396 # Zuldazar Groundbloom Assortment
+        costs:
+          1560: 25
+
+      - id: 269526 # Zuldazar Palm Sprout
+        costs:
+          1560: 50
+
+      - id: 286367 # Zuldazar Pitcher Plant
+        costs:
+          1560: 50
+
+      - id: 286394 # Zuldazar Thorncrown Tree
+        costs:
+          1560: 150
+
+      - id: 286369 # Zuldazar Trapper Plant
+        costs:
+          1560: 50

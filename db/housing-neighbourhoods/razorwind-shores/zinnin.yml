@@ -1,0 +1,73 @@
+things:
+  - id: 255949
+    type: "vendor"
+    name: "Zin'nin"
+    note: "Mixologist & Theater Decor Specialist"
+
+    locations:
+      here: # razorwind_shores
+        - 41.2 79 horde
+
+    contents:
+
+      # 0
+
+      - id: 163132 # Bijou on the Beach
+        costs:
+          0: 3 # Gold
+
+      - id: 163136 # Grotto Punch
+        costs:
+          0: 3 # Gold
+
+      - id: 162551 # Jani Juice
+        costs:
+          0: 3 # Gold
+
+      - id: 162574 # Mojo'ito
+        costs:
+          0: 3 # Gold
+
+      - id: 163165 # Tiki Tumbler
+        costs:
+          0: 3 # Gold
+
+      - id: 288021 # Admiralty Theater Curtains
+        costs:
+          3363: 15
+
+      - id: 288023 # Glorious Theater Curtains
+        costs:
+          3363: 15
+
+      - id: 288027 # Improvised Theater Curtains
+        costs:
+          3363: 15
+
+      - id: 288029 # Light Theater Curtains
+        costs:
+          3363: 15
+
+      - id: 288025 # Regal Theater Curtains
+        costs:
+          3363: 15
+
+      - id: 288037 # Ruined Theater Curtains
+        costs:
+          3363: 15
+
+      - id: 288035 # Striped Theater Curtains
+        costs:
+          3363: 15
+
+      - id: 288031 # Student's Theater Curtains
+        costs:
+          3363: 15
+
+      - id: 288039 # Tattered Theater Curtains
+        costs:
+          3363: 15
+
+      - id: 288033 # Traditional Theater Curtains
+        costs:
+          3363: 15
