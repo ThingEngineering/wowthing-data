@@ -86,6 +86,10 @@ groups:
     - 2645 # Kalu'ak Crest-Horn (2026-12)
     - 2649 # Whaletested Crest-Horn (2026-12)
 
+- name: "2027"
+  things:
+    - 3164 # Thundering Primal Stegodon (2027-01)
+
 - name: "Bonus Reward"
   things:
     - 1577 # Ash'adar, Harbringer of Dawn (February 2023)
@@ -153,4 +157,3 @@ groups:
     - 3161 # Attuned Ancient Stegodon
     - 3162 # Crackling Ancient Stegodon
     - 3163 # Rumbling Jungle Stegodon
-    - 3164 # Thundering Primal Stegodon
