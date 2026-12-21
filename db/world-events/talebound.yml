@@ -345,15 +345,23 @@ things:
 
       # Armor
 
-      - id: 282413 # Blood-Spattered Ritual Cap [head]
-        costs:
-          3361: 1000
-
       - id: 235340 # Mad Raven-Witch Mask [head]
         costs:
           3361: 1000
 
+      - id: 282413 # Blood-Spattered Ritual Cap [head]
+        costs:
+          3361: 1000
+
       - id: 282412 # Slayer's Ashen Cap [head]
+        costs:
+          3361: 1000
+
+      - id: 287098 # Witch-Scribe's Haunted Scroll [back]
+        costs:
+          3361: 1500
+
+      - id: 234601 # Wings of the Fae Courier [back]
         costs:
           3361: 1000
 
@@ -372,14 +380,6 @@ things:
       - id: 230047 # Prowler's Plum Shoulder Cape [back]
         costs:
           3361: 600
-
-      - id: 234601 # Wings of the Fae Courier [back]
-        costs:
-          3361: 1000
-
-      - id: 287098 # Witch-Scribe's Haunted Scroll [back]
-        costs:
-          3361: 1500
 
       # Weapons - Rare
 
