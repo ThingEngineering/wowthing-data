@@ -9,278 +9,83 @@ things:
         - 55.2 76.6
 
     groups:
-      - name: "War Mode - Cloth"
-        range: 8
-        sortKey: "pvp-1-1"
 
-      - name: "War Mode - Leather"
-        range: 8
-        sortKey: "pvp-1-2"
+      - name: "S38 - Warmonger"
+        range: 5
+        sortKey: "pvp-38-0"
 
-      - name: "War Mode - Mail"
-        range: 8
-        sortKey: "pvp-1-3"
+      - name: "S39 - Warmonger"
+        range: 5
+        sortKey: "pvp-39-0"
 
-      - name: "War Mode - Plate"
-        range: 8
-        sortKey: "pvp-1-4"
-
-      - name: "War Mode - Cloaks"
-        range: 4
-        sortKey: "pvp-1-5"
-
-      - name: "War Mode - Weapons"
-        range: -1
-        sortKey: "pvp-1-9"
+      - name: "S40 - Warmonger"
+        range: 5
+        sortKey: "pvp-40-0"
 
     contents:
 
-      # 0 set=4267
+      # Season 1
 
-      - id: 230109 # Prized Warmonger's Crown [cloth head]
+      - id: 251016 # Ensemble: Forged Warmonger's Cloth Armor
         costs:
-          2123: 875
+          1137642: 12
 
-      - id: 230113 # Prized Warmonger's Mantle [cloth shoulders]
+      - id: 251017 # Ensemble: Forged Warmonger's Leather Armor
         costs:
-          2123: 700
+          1137642: 12
 
-      - id: 230106 # Prized Warmonger's Garb [cloth chest]
+      - id: 251018 # Ensemble: Forged Warmonger's Mail Armor
         costs:
-          2123: 875
+          1137642: 12
 
-      - id: 230112 # Prized Warmonger's Bindings [cloth wrists]
+      - id: 251019 # Ensemble: Forged Warmonger's Plate Armor
         costs:
-          2123: 525
+          1137642: 12
 
-      - id: 230108 # Prized Warmonger's Gloves [cloth hands]
+      - id: 251020 # Arsenal: Forged Warmonger's Weapons
         costs:
-          2123: 700
+          1137642: 80
 
-      - id: 230111 # Prized Warmonger's Cord [cloth waist]
+      # Season 2
+
+      - id: 251236 # Ensemble: Prized Warmonger's Cloth Armor
         costs:
-          2123: 700
+          1137642: 12
 
-      - id: 230110 # Prized Warmonger's Pants [cloth legs]
+      - id: 251237 # Ensemble: Prized Warmonger's Leather Armor
         costs:
-          2123: 875
+          1137642: 12
 
-      - id: 230107 # Prized Warmonger's Slippers [cloth feet]
+      - id: 251238 # Ensemble: Prized Warmonger's Mail Armor
         costs:
-          2123: 700
+          1137642: 12
 
-      # 0 set=4268
-
-      - id: 230116 # Prized Warmonger's Hood [leather head]
+      - id: 251239 # Ensemble: Prized Warmonger's Plate Armor
         costs:
-          2123: 875
+          1137642: 12
 
-      - id: 230121 # Prized Warmonger's Shoulderguard [leather shoulders]
+      - id: 251240 # Arsenal: Prized Warmonger's Weapons
         costs:
-          2123: 700
+          1137642: 80
 
-      - id: 230120 # Prized Warmonger's Jerkin [leather chest]
+      # Season 3
+
+      - id: 251243 # Ensemble: Astral Warmonger's Cloth Armor
         costs:
-          2123: 875
+          1137642: 12
 
-      - id: 230119 # Prized Warmonger's Wraps [leather wrists]
+      - id: 251244 # Ensemble: Astral Warmonger's Leather Armor
         costs:
-          2123: 525
+          1137642: 12
 
-      - id: 230115 # Prized Warmonger's Handwraps [leather hands]
+      - id: 251245 # Ensemble: Astral Warmonger's Mail Armor
         costs:
-          2123: 700
+          1137642: 12
 
-      - id: 230118 # Prized Warmonger's Belt [leather waist]
+      - id: 251246 # Ensemble: Astral Warmonger's Plate Armor
         costs:
-          2123: 700
+          1137642: 12
 
-      - id: 230117 # Prized Warmonger's Breeches [leather legs]
+      - id: 251247 # Arsenal: Astral Warmonger's Weapons
         costs:
-          2123: 875
-
-      - id: 230114 # Prized Warmonger's Boots [leather feet]
-        costs:
-          2123: 700
-
-      # 0 set=4269
-
-      - id: 230133 # Prized Warmonger's Helm [mail head]
-        costs:
-          2123: 875
-
-      - id: 230135 # Prized Warmonger's Epaulets [mail shoulders]
-        costs:
-          2123: 700
-
-      - id: 230130 # Prized Warmonger's Chestguard [mail chest]
-        costs:
-          2123: 875
-
-      - id: 230137 # Prized Warmonger's Armguards [mail wrists]
-        costs:
-          2123: 525
-
-      - id: 230132 # Prized Warmonger's Grips [mail hands]
-        costs:
-          2123: 700
-
-      - id: 230136 # Prized Warmonger's Cinch [mail waist]
-        costs:
-          2123: 700
-
-      - id: 230134 # Prized Warmonger's Leggings [mail legs]
-        costs:
-          2123: 875
-
-      - id: 230131 # Prized Warmonger's Greaves [mail feet]
-        costs:
-          2123: 700
-
-      # 0 set=4270
-
-      - id: 230122 # Prized Warmonger's Faceplate [plate head]
-        costs:
-          2123: 875
-
-      - id: 230127 # Prized Warmonger's Spaulders [plate shoulders]
-        costs:
-          2123: 700
-
-      - id: 230123 # Prized Warmonger's Cuirass [plate chest]
-        costs:
-          2123: 875
-
-      - id: 230129 # Prized Warmonger's Bracers [plate wrists]
-        costs:
-          2123: 525
-
-      - id: 230125 # Prized Warmonger's Gauntlets [plate hands]
-        costs:
-          2123: 700
-
-      - id: 230128 # Prized Warmonger's Clasp [plate waist]
-        costs:
-          2123: 700
-
-      - id: 230126 # Prized Warmonger's Legguards [plate legs]
-        costs:
-          2123: 875
-
-      - id: 230124 # Prized Warmonger's Sabatons [plate feet]
-        costs:
-          2123: 700
-
-      # 0 set=4267
-
-      - id: 230140 # Prized Warmonger's Cloak [cloak]
-        costs:
-          2123: 525
-
-      # 0 set=4268
-
-      - id: 230141 # Prized Warmonger's Drape [cloak]
-        costs:
-          2123: 525
-
-      # 0 set=4269
-
-      - id: 230138 # Prized Warmonger's Cape [cloak]
-        costs:
-          2123: 525
-
-      # 0 set=4270
-
-      - id: 230139 # Prized Warmonger's Shawl [cloak]
-        costs:
-          2123: 525
-
-      # 0
-
-      - id: 230142 # Prized Warmonger's Battleaxe [1h ? axe]
-        costs:
-          2123: 875
-
-      - id: 230144 # Prized Warmonger's Carver [1h ? axe]
-        costs:
-          2123: 875
-
-      - id: 230143 # Prized Warmonger's Hatchet [1h ? axe]
-        costs:
-          2123: 1225
-
-      - id: 230153 # Prized Warmonger's Club [1h ? mace]
-        costs:
-          2123: 1225
-
-      - id: 230161 # Prized Warmonger's Crusher [1h ? mace]
-        costs:
-          2123: 875
-
-      - id: 230155 # Prized Warmonger's Gavel [1h ? mace]
-        costs:
-          2123: 875
-
-      - id: 230154 # Prized Warmonger's Hammer [1h ? mace]
-        costs:
-          2123: 875
-
-      - id: 230160 # Prized Warmonger's Mace [1h ? mace]
-        costs:
-          2123: 875
-
-      - id: 230162 # Prized Warmonger's Scepter [1h ? mace]
-        costs:
-          2123: 1225
-
-      - id: 230163 # Prized Warmonger's Dagger [? dagger]
-        costs:
-          2123: 1225
-
-      - id: 230164 # Prized Warmonger's Dirk [? dagger]
-        costs:
-          2123: 875
-
-      - id: 230146 # Prized Warmonger's Twinblade [warglaive]
-        costs:
-          2123: 875
-
-      - id: 230151 # Prized Warmonger's Broadsword [2h ? sword]
-        costs:
-          2123: 1750
-
-      - id: 230150 # Prized Warmonger's Greatsword [2h ? sword]
-        costs:
-          2123: 1750
-
-      - id: 230157 # Prized Warmonger's Impaler [polearm]
-        costs:
-          2123: 1750
-
-      - id: 230158 # Prized Warmonger's Spear [polearm]
-        costs:
-          2123: 1750
-
-      - id: 230149 # Prized Warmonger's Battlestaff [staff]
-        costs:
-          2123: 1750
-
-      - id: 230148 # Prized Warmonger's Spire [staff]
-        costs:
-          2123: 1750
-
-      - id: 230145 # Prized Warmonger's Flameshot [gun]
-        costs:
-          2123: 1750
-
-      - id: 230159 # Prized Warmonger's Wand [wand]
-        costs:
-          2123: 1225
-
-      - id: 230147 # Prized Warmonger's Firebomb [off-hand]
-        costs:
-          2123: 525
-
-      - id: 230156 # Prized Warmonger's Aegis [shield]
-        costs:
-          2123: 525
+          1137642: 80
