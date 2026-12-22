@@ -19,6 +19,10 @@ things:
         range: 13
         sortKey: "z-tw-00-00"
 
+      - name: "Classic TW - Decor"
+        range: 4
+        sortKey: "z-tw-08-1"
+
       - name: "Classic TW - Armor"
         range: 14
         sortKey: "z-tw-00-2"
@@ -91,6 +95,24 @@ things:
       - id: 224192 # Practice Ravager
         costs:
           1166: 200
+
+      # Decor
+
+      - id: 287649 # Scarlet Crusade Cannon [decor]
+        costs:
+          1166: 150
+
+      - id: 287665 # Scarlet Cathedral Altar [decor]
+        costs:
+          1166: 60
+
+      - id: 287662 # Scarlet Crusade Banner [decor]
+        costs:
+          1166: 60
+
+      - id: 287652 # Scarlet Crusader's Shield [decor]
+        costs:
+          1166: 60
 
       # Armor
 
