@@ -1,0 +1,81 @@
+things:
+  - id: 268106
+    type: "vendor"
+    name: "Taifa"
+    note: "Endeavor Trader"
+
+    locations:
+      housing/razorwind_shores:
+        - 54.2 56
+      housing/founders_point:
+        - 52.8 37.8
+
+    groups:
+      - name: "Endeavors - Tortollan"
+        range: -1
+
+    contents:
+
+      - id: 280238 # Half-Shell Hot Pot
+        costs:
+          3363: 10
+
+      - id: 280873 # Protected Tortollan Scroll Case
+        costs:
+          3363: 5
+
+      - id: 280244 # Tortollan Traveler's Tincture
+        costs:
+          3363: 5
+
+      # Milestone 1
+
+      - id: 280221 # Sealeather Sack
+        costs:
+          3363: 10
+
+      - id: 280242 # Tortollan Traveler's Chest
+        costs:
+          3363: 15
+
+      # Milestone 2
+
+      - id: 280230 # Empty Tortollan Display Rack
+        costs:
+          3363: 20
+
+      - id: 280215 # Tortollan Tarp Tent
+        costs:
+          3363: 20
+
+      # Milestone 3
+
+      - id: 280227 # Apothecary's Tortollan Display Rack
+        costs:
+          3363: 25
+
+      - id: 280223 # Collector's Tortollan Display Rack
+        costs:
+          3363: 25
+
+      - id: 280240 # Compact Cookfire
+        costs:
+          3363: 20
+
+      - id: 280225 # Mason's Tortollan Display Rack
+        costs:
+          3363: 25
+
+      # Milestone 4
+
+      - id: 280236 # Ancient Memories of the Sea
+        costs:
+          3363: 30
+
+      - id: 280234 # Sea Glass Bauble
+        costs:
+          3363: 15
+
+      - id: 280232 # Sea Glass Lamp Post
+        costs:
+          3363: 15

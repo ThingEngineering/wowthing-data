@@ -1,0 +1,85 @@
+things:
+  - id: 260485
+    type: "vendor"
+    name: "Griftah"
+    note: "Endeavor Trader"
+
+    locations:
+      housing/razorwind_shores:
+        - 54.2 56
+      housing/founders_point:
+        - 52.8 37.8
+
+    groups:
+      - name: "Endeavors - Amani"
+        range: -1
+
+    contents:
+
+      - id: 274527 # Amani Building Peg
+        costs:
+          3363: 2
+
+      - id: 274529 # Forest Troll Fence
+        costs:
+          3363: 15
+
+      - id: 274531 # Forest Troll Fencepost
+        costs:
+          3363: 10
+
+      - id: 274525 # Steamy Romance Tablet
+        costs:
+          3363: 10
+
+      # Milestone 1
+
+      - id: 274521 # Amani Road Marker
+        costs:
+          3363: 15
+
+      - id: 263317 # Amani Wicker Crate
+        costs:
+          3363: 10
+
+      - id: 274523 # Woven Forest Troll Rug
+        costs:
+          3363: 15
+
+      # Milestone 2
+
+      - id: 263708 # Amani Anvil
+        costs:
+          3363: 15
+
+      - id: 274518 # Amani Decorative Plinth
+        costs:
+          3363: 20
+
+      # Milestone 3
+
+      - id: 255649 # Amani Water Well
+        costs:
+          3363: 15
+
+      - id: 274533 # Witch Doctor's Punch Bowl
+        costs:
+          3363: 15
+
+      # Milestone 4
+
+      - id: 274505 # Shrine of Akil'zon, Loa of Victory
+        costs:
+          3363: 30
+
+      - id: 274539 # Shrine of Halazzi, Loa of the Hunt
+        costs:
+          3363: 30
+
+      - id: 274537 # Shrine of Jan'alai, Loa of Fire
+        costs:
+          3363: 30
+
+      - id: 274535 # Shrine of Nalorakk, Loa of War
+        costs:
+          3363: 30
