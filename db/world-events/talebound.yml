@@ -357,6 +357,10 @@ things:
         costs:
           3361: 1000
 
+      - id: 287097 # Alchemist's Research Kit [back]
+        costs:
+          3361: 1500
+
       - id: 287098 # Witch-Scribe's Haunted Scroll [back]
         costs:
           3361: 1500
@@ -364,10 +368,6 @@ things:
       - id: 234601 # Wings of the Fae Courier [back]
         costs:
           3361: 1000
-
-      - id: 287097 # Alchemist's Research Kit [back]
-        costs:
-          3361: 1500
 
       - id: 242524 # Blood-Cursed Ritual Cauldron [back]
         costs:
@@ -560,3 +560,59 @@ things:
       - id: 282383 # Fallen Guardsman's Buckler [shield]
         costs:
           3361: 700
+
+  - id: 5000002
+    type: "vendor"
+    name: "Traveling Raven"
+
+    locations:
+      "11-midnight/silvermoon_city":
+        - 49.6 65.4
+    
+    groups:
+      - name: "Achievements"
+        sortKey: "talebound-0"
+        range: -1
+
+    contents:
+
+      - id: 288899 # Hexed Tiny Tome [toy]
+      - id: 288912 # Wood-Cursed Hearthstone [toy]
+
+      # XP potions
+
+      - id: 288972 # Court of Night Wisdom
+      - id: 288957 # Darkhaven Wisdom
+      - id: 288970 # Greenthistle Wisdom
+      - id: 288971 # Greywake's Wisdom
+
+      # Gear
+
+      - id: 288984 # Cache of Champion Treasures
+      - id: 288980 # Cache of Heroic Treasures
+      - id: 288981 # Cache of Heroic Treasures
+      - id: 288986 # Cache of Heroic Treasures
+      - id: 288987 # Cache of Heroic Treasures
+      - id: 288982 # Cache of Mythic Treasures
+
+      # Currency
+
+      - id: 288959 # Nebulous Voidcache
+      - id: 288960 # Nebulous Voidcache
+      - id: 288961 # Nebulous Voidcache
+      - id: 288965 # Venomstone Cache
+      - id: 288964 # Venomstone Cache
+      - id: 288962 # Venomstone Cache
+      - id: 288963 # Venomstone Cache
+      - id: 288966 # Voidlight Marl Prism
+      - id: 288968 # Voidlight Marl Crystal
+      - id: 288969 # Voidlight Marl Crystal
+      - id: 288979 # Champion Mistcrest Pouch
+      - id: 288977 # Hero Mistcrest Pouch
+      - id: 288978 # Hero Mistcrest Pouch
+      - id: 288975 # Myth Mistcrest Pouch
+      - id: 288976 # Myth Mistcrest Pouch
+
+      - id: 288974 # Outfitter's Crate
+      - id: 288973 # Packed Alchemy Crate
+      - id: 288442 # Satchel of Unread Stories
