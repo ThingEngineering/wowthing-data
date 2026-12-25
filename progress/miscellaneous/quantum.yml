@@ -1,0 +1,129 @@
+name: "Quantum"
+groups:
+
+- name: "Quantum Armor"
+  icon: "item/208064"
+  lookup: armor
+  type: quest
+  data:
+    cloth:
+      - id: 77629
+        name: "Cloth Head"
+
+      - id: 77641
+        name: "Cloth Shoulders"
+
+      - id: 77637
+        name: "Cloth Chestpiece"
+
+      - id: 77633
+        name: "Cloth Gloves"
+
+      - id: 77625
+        name: "Cloth Legs"
+
+    leather:
+      - id: 77628
+        name: "Leather Head"
+
+      - id: 77640
+        name: "Leather Shoulders"
+
+      - id: 77636
+        name: "Leather Chest"
+
+      - id: 77632
+        name: "Leather Gloves"
+
+      - id: 77624
+        name: "Leather Legs"
+
+    mail:
+      - id: 77627
+        name: "Mail Head"
+
+      - id: 77639
+        name: "Mail Shoulders"
+
+      - id: 77635
+        name: "Mail Chest"
+
+      - id: 77631
+        name: "Mail Gloves"
+
+      - id: 77623
+        name: "Mail Legs"
+
+    plate:
+      - id: 77626
+        name: "Plate Head"
+
+      - id: 77638
+        name: "Plate Shoulders"
+
+      - id: 77634
+        name: "Plate Chest"
+
+      - id: 77630
+        name: "Plate Gloves"
+
+      - id: 77622
+        name: "Plate Legs"
+
+- name: "Quantum Weapons"
+  icon: "item/208109"
+  lookup: none
+  type: quest
+  data:
+    0:
+
+      - id: 77597
+        name: "One-Handed Axe"
+
+      - id: 77596
+        name: "One-Handed Mace"
+
+      - id: 77595
+        name: "One-Handed Sword"
+
+      - id: 77606
+        name: "Dagger"
+
+      - id: 77607
+        name: "Fist"
+
+      - id: 77608
+        name: "Warglaive"
+
+      - id: 77599
+        name: "Two-Handed Axe"
+
+      - id: 77600
+        name: "Two-Handed Mace"
+
+      - id: 77598
+        name: "Two-Handed Sword"
+
+      - id: 77602
+        name: "Polearm"
+
+      - id: 77601
+        name: "Staff"
+
+      - id: 77603
+        name: "Bow"
+
+      - id: 77604
+        name: "Crossbow"
+
+      - id: 77605
+        name: "Gun"
+
+      - id: 77610
+        name: "Wand"
+
+      - id: 77609
+        name: "Off-hand"
+
+      - id: 77611
+        name: "Shield"
