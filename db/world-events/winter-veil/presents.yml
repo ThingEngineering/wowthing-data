@@ -69,26 +69,32 @@ things:
       
       - id: 17724 # Pattern: Green Holiday Shirt [tailoring]
 
+
+  - id: 128670 # Savage Gift (Garrison)
+    type: "item"
+    reset: "never"
+    contents:
+      - id: 128671 # Minion of Grumpus
+
   - id: 286667 # Gently Shaken Gift (2026)
     type: "item"
     reset: "never"
 
     contents:
-
       - id: 286661 # Petite Snow Buddy [pet]
+
 
   - id: 287099 # Tiny, Fragile Gift (2026)
     type: "item"
     reset: "never"
 
     contents:
-
       - id: 287093 # The Ornament of Midnight [decor]
+
 
   - id: 286668 # Winter Veil Gift (2026)
     type: "item"
     reset: "never"
 
     contents:
-      
       - id: 286660 # Throw Bow [toy]
