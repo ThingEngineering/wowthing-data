@@ -14,7 +14,7 @@ groups:
 
       - id: 2061
         name: "Advanced"
-        description: "44 41"
+        description: "46 41"
 
       - id: 2183
         name: "Reverse"
@@ -41,7 +41,7 @@ groups:
 
       - id: 2063
         name: "Advanced"
-        description: "44 41"
+        description: "46 41"
 
       - id: 2184
         name: "Reverse"
@@ -68,7 +68,7 @@ groups:
 
       - id: 2065
         name: "Advanced"
-        description: "50 47"
+        description: "52 47"
 
       - id: 2185
         name: "Reverse"
@@ -95,7 +95,7 @@ groups:
 
       - id: 2067
         name: "Advanced"
-        description: "59 56"
+        description: "60 55"
 
       - id: 2186
         name: "Reverse"
@@ -152,7 +152,7 @@ groups:
 
       - id: 2120
         name: "Advanced"
-        description: "46 43"
+        description: "48 43"
 
       - id: 2187
         name: "Reverse"

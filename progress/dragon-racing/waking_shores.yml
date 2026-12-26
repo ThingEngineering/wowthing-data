@@ -10,7 +10,7 @@ groups:
     0:
       - id: 2042
         name: "Normal"
-        description: "66 64"
+        description: "56 53"
 
       - id: 2044
         name: "Advanced"
@@ -37,7 +37,7 @@ groups:
     0:
       - id: 2048
         name: "Normal"
-        description: "45 43"
+        description: "45 42"
 
       - id: 2049
         name: "Advanced"
@@ -64,7 +64,7 @@ groups:
     0:
       - id: 2052
         name: "Normal"
-        description: "53 47"
+        description: "53 50"
 
       - id: 2053
         name: "Advanced"
@@ -91,7 +91,7 @@ groups:
     0:
       - id: 2054
         name: "Normal"
-        description: "56 48"
+        description: "55 52"
 
       - id: 2055
         name: "Advanced"
@@ -118,7 +118,7 @@ groups:
     0:
       - id: 2056
         name: "Normal"
-        description: "48 43"
+        description: "48 45"
 
       - id: 2057
         name: "Advanced"
@@ -199,7 +199,7 @@ groups:
     0:
       - id: 2050
         name: "Normal"
-        description: "43 41"
+        description: "43 40"
 
       - id: 2051
         name: "Advanced"

@@ -10,15 +10,15 @@ groups:
     0:
       - id: 2959
         name: "Normal"
-        description: "65 70"
+        description: "70 65"
 
       - id: 2965
         name: "Advanced"
-        description: "59 62"
+        description: "65 62"
 
       - id: 2971
         name: "Reverse"
-        description: "61 64"
+        description: "67 64"
 
 - name: "Tenir's Traversal"
   icon: "achievement/20598"

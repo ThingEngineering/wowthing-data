@@ -18,7 +18,7 @@ groups:
 
       - id: 2258
         name: "Reverse"
-        description: "57 52"
+        description: "58 53"
 
       - id: 2486
         name: "Challenge"
@@ -99,7 +99,7 @@ groups:
 
       - id: 2261
         name: "Reverse"
-        description: "77 70"
+        description: "75 70"
 
       - id: 2492
         name: "Challenge"
@@ -149,7 +149,7 @@ groups:
 
       - id: 2257
         name: "Advanced"
-        description: "62 57"
+        description: "63 58"
 
       - id: 2263
         name: "Reverse"
