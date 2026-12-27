@@ -1,0 +1,14 @@
+tags:
+  - "event:maw-assault-venthyr"
+
+things:
+  - id: 63822
+    type: "quest"
+    name: "Assault Quest"
+    reset: weekly
+
+    contents:
+
+      - id: 185996 # Harvester's Dredwing Saddle [mount]
+
+      - id: 187410 # Death's Advance Battlefield Drape [back]

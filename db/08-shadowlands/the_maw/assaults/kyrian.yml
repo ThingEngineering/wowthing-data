@@ -1,0 +1,25 @@
+tags:
+  - "event:maw-assault-kyrian"
+
+things:
+  - id: 63824
+    type: "quest"
+    name: "Assault Quest"
+    reset: weekly
+
+    contents:
+
+      - id: 186546 # Copperback Etherwyrm [pet]
+
+      - id: 187185 # Vesper of Faith [toy]
+
+      - id: 187410 # Death's Advance Battlefield Drape [back]
+
+  - id: 368935
+    type: "object"
+    name: "Sinfall Screecher Cage"
+    trackingQuestId: 64039
+
+    contents:
+      
+      - id: 186544 # Sinfall Screecher [pet]

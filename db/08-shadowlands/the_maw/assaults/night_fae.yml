@@ -1,0 +1,35 @@
+tags:
+  - "event:maw-assault-night-fae"
+
+things:
+  - id: 63823
+    type: "quest"
+    name: "Assault Quest"
+    reset: weekly
+
+    contents:
+
+      - id: 186000 # Legsplittyer War Harness [mount]
+
+      - id: 186547 # Invasive Buzzer [pet]
+
+      - id: 185052 # Hippo Soul [soulshape]
+
+      - id: 187410 # Death's Advance Battlefield Drape [back]
+
+  - id: 368645 # Rift Hidden Cache
+    type: "object"
+    name: "Rift Hidden Cache"
+
+    contents:
+
+      - id: 187251 # Shaded Skull Shoulderguards
+
+  - id: 368653 # Etherwyrm Cage
+    type: "object"
+    name: "Etherwyrm Cage"
+    trackingQuestId: 64000
+
+    contents:
+      
+      - id: 186191 # Infused Etherwyrm [pet]

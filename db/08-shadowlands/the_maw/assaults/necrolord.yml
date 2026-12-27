@@ -1,0 +1,16 @@
+tags:
+  - "event:maw-assault-necrolord"
+
+things:
+  - id: 63543
+    type: "quest"
+    name: "Assault Quest"
+    reset: weekly
+
+    contents:
+
+      - id: 186103 # Undying Darkhound's Harness [mount]
+
+      - id: 186557 # Fodder [pet]
+
+      - id: 187410 # Death's Advance Battlefield Drape [back]
