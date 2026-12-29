@@ -18,21 +18,25 @@ things:
         range: 16
         sortKey: "z-tw-01-0"
 
+      - name: "TBC TW - Decor"
+        range: 4
+        sortKey: "z-tw-01-1"
+
       - name: "TBC TW - Ensembles"
         range: 5
-        sortKey: "z-tw-01-1"
+        sortKey: "z-tw-01-2"
 
       - name: "TBC TW - Armor"
         range: 19
-        sortKey: "z-tw-01-2"
+        sortKey: "z-tw-01-3"
 
       - name: "TBC TW - Weapons"
         range: 12
-        sortKey: "z-tw-01-4"
+        sortKey: "z-tw-01-5"
 
       - name: "TBC TW - $$$ Weapons"
         range: -1
-        sortKey: "z-tw-01-5"
+        sortKey: "z-tw-01-6"
 
     contents:
 
@@ -109,6 +113,24 @@ things:
       - id: 207112 # Grimoire of the Void-Touched Fel Imp
         costs:
           1166: 1000
+
+      # Decor
+
+      - id: 287679 # Dorothee's Journey Backdrop
+        costs:
+          1166: 150
+
+      - id: 287672 # Karazhan Library Stacks
+        costs:
+          1166: 150
+
+      - id: 287676 # Red Riding Hood Backdrop
+        costs:
+          1166: 150
+
+      - id: 287674 # Romulo and Julianne Backdrop
+        costs:
+          1166: 150
 
       # Ensembles
 
