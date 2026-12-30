@@ -1,0 +1,412 @@
+things:
+  - id: 55072
+    type: "vendor"
+    name: "Barum"
+    note: "Replica Armor Prizes"
+
+    locations:
+      here: # unknown
+        - 47.8 66.6
+
+    groups:
+      - name: "Unavailable - D2 Ensembles"
+        range: 9
+        sortKey: "d0-0"
+
+      - name: ":class-mage: Magister's Regalia"
+        range: 8
+        sortKey: "d1-1"
+
+      - name: ":class-priest: Vestments of the Devout"
+        range: 8
+        sortKey: "d1-2"
+      
+      - name: ":class-warlock: Dreadmist Raiment"
+        range: 8
+        sortKey: "d1-3"
+      
+      - name: ":class-druid: Wildheart Raiment"
+        range: 8
+        sortKey: "d1-4"
+      
+      - name: ":class-rogue: Shadowcraft Armor"
+        range: 8
+        sortKey: "d1-5"
+
+      - name: ":class-hunter: Beaststalker Armor"
+        range: 8
+        sortKey: "d1-6"
+      
+      - name: ":class-shaman: The Elements"
+        range: 8
+        sortKey: "d1-7"
+      
+      - name: ":class-paladin: Lightforge Armor"
+        range: 8
+        sortKey: "d1-8"
+      
+      - name: ":class-warrior: Battlegear of Valor"
+        range: 8
+        sortKey: "d1-9"
+
+    contents:
+
+      # Mage
+
+      - id: 171978 # Ensemble: Magister's Regalia
+        costs:
+          515: 75
+
+      # Priest
+
+      - id: 171980 # Ensemble: Vestments of the Devout
+        costs:
+          515: 75
+
+      # Warlock
+
+      - id: 171983 # Ensemble: Dreadmist Raiment
+        costs:
+          515: 75
+
+      # Druid
+
+      - id: 171976 # Ensemble: Wildheart Raiment
+        costs:
+          515: 75
+
+      # Rogue
+
+      - id: 171981 # Ensemble: Shadowcraft Armor
+        costs:
+          515: 75
+
+      # Hunter
+
+      - id: 171977 # Ensemble: Beaststalker Armor
+        costs:
+          515: 75
+
+      # Shaman
+
+      - id: 171982 # Ensemble: The Elements
+        costs:
+          515: 75
+
+      # Paladin
+
+      - id: 171979 # Ensemble: Lightforge Armor
+        costs:
+          515: 75
+
+      # Warrior
+
+      - id: 171984 # Ensemble: Battlegear of Valor
+        costs:
+          515: 75
+
+      # Mage
+
+      - id: 78188 # Replica Magister's Crown [cloth head]
+        costs:
+          515: 75
+
+      - id: 78191 # Replica Magister's Mantle [cloth shoulders]
+        costs:
+          515: 75
+
+      - id: 78190 # Replica Magister's Robes [cloth chest]
+        costs:
+          515: 75
+
+      - id: 78193 # Replica Magister's Bindings [cloth wrists]
+        costs:
+          515: 55
+
+      - id: 78187 # Replica Magister's Gloves [cloth hands]
+        costs:
+          515: 55
+
+      - id: 78192 # Replica Magister's Belt [cloth waist]
+        costs:
+          515: 55
+
+      - id: 78189 # Replica Magister's Leggings [cloth legs]
+        costs:
+          515: 75
+
+      - id: 78186 # Replica Magister's Boots [cloth feet]
+        costs:
+          515: 55
+
+      # Priest
+
+      - id: 78205 # Replica Devout Crown [cloth head]
+        costs:
+          515: 75
+
+      - id: 78204 # Replica Devout Mantle [cloth shoulders]
+        costs:
+          515: 75
+
+      - id: 78209 # Replica Devout Robe [cloth chest]
+        costs:
+          515: 75
+
+      - id: 78211 # Replica Devout Bracers [cloth wrists]
+        costs:
+          515: 55
+
+      - id: 78208 # Replica Devout Gloves [cloth hands]
+        costs:
+          515: 55
+
+      - id: 78207 # Replica Devout Belt [cloth waist]
+        costs:
+          515: 55
+
+      - id: 78206 # Replica Devout Skirt [cloth legs]
+        costs:
+          515: 75
+
+      - id: 78210 # Replica Devout Sandals [cloth feet]
+        costs:
+          515: 55
+
+      # Warlock
+
+      - id: 78227 # Replica Dreadmist Mask [cloth head]
+        costs:
+          515: 75
+
+      - id: 78226 # Replica Dreadmist Mantle [cloth shoulders]
+        costs:
+          515: 75
+
+      - id: 78225 # Replica Dreadmist Robe [cloth chest]
+        costs:
+          515: 75
+
+      - id: 78229 # Replica Dreadmist Bracers [cloth wrists]
+        costs:
+          515: 55
+
+      - id: 78223 # Replica Dreadmist Wraps [cloth hands]
+        costs:
+          515: 55
+
+      - id: 78222 # Replica Dreadmist Belt [cloth waist]
+        costs:
+          515: 55
+
+      - id: 78228 # Replica Dreadmist Leggings [cloth legs]
+        costs:
+          515: 75
+
+      - id: 78224 # Replica Dreadmist Sandals [cloth feet]
+        costs:
+          515: 55
+
+      # Druid
+
+      - id: 78238 # Replica Wildheart Cowl [leather head]
+        costs:
+          515: 75
+
+      - id: 78239 # Replica Wildheart Spaulders [leather shoulders]
+        costs:
+          515: 75
+
+      - id: 78242 # Replica Wildheart Vest [leather chest]
+        costs:
+          515: 75
+
+      - id: 78240 # Replica Wildheart Bracers [leather wrists]
+        costs:
+          515: 55
+
+      - id: 78241 # Replica Wildheart Gloves [leather hands]
+        costs:
+          515: 55
+
+      - id: 78244 # Replica Wildheart Belt [leather waist]
+        costs:
+          515: 55
+
+      - id: 78245 # Replica Wildheart Kilt [leather legs]
+        costs:
+          515: 75
+
+      - id: 78243 # Replica Wildheart Boots [leather feet]
+        costs:
+          515: 55
+
+      # Rogue
+
+      - id: 78260 # Replica Shadowcraft Cap [leather head]
+        costs:
+          515: 75
+
+      - id: 78261 # Replica Shadowcraft Spaulders [leather shoulders]
+        costs:
+          515: 75
+
+      - id: 78254 # Replica Shadowcraft Tunic [leather chest]
+        costs:
+          515: 75
+
+      - id: 78255 # Replica Shadowcraft Bracers [leather wrists]
+        costs:
+          515: 55
+
+      - id: 78257 # Replica Shadowcraft Gloves [leather hands]
+        costs:
+          515: 55
+
+      - id: 78259 # Replica Shadowcraft Belt [leather waist]
+        costs:
+          515: 55
+
+      - id: 78258 # Replica Shadowcraft Pants [leather legs]
+        costs:
+          515: 75
+
+      - id: 78256 # Replica Shadowcraft Boots [leather feet]
+        costs:
+          515: 55
+
+      # Hunter
+
+      - id: 78275 # Replica Beaststalker's Cap [mail head]
+        costs:
+          515: 75
+
+      - id: 78273 # Replica Beaststalker's Mantle [mail shoulders]
+        costs:
+          515: 75
+
+      - id: 78270 # Replica Beaststalker's Tunic [mail chest]
+        costs:
+          515: 75
+
+      - id: 78277 # Replica Beaststalker's Bindings [mail wrists]
+        costs:
+          515: 55
+
+      - id: 78271 # Replica Beaststalker's Gloves [mail hands]
+        costs:
+          515: 55
+
+      - id: 78274 # Replica Beaststalker's Belt [mail waist]
+        costs:
+          515: 55
+
+      - id: 78276 # Replica Beaststalker's Pants [mail legs]
+        costs:
+          515: 75
+
+      - id: 78272 # Replica Beaststalker's Boots [mail feet]
+        costs:
+          515: 55
+
+      # Shaman
+
+      - id: 78286 # Replica Coif of Elements [mail head]
+        costs:
+          515: 75
+
+      - id: 78288 # Replica Pauldrons of Elements [mail shoulders]
+        costs:
+          515: 75
+
+      - id: 78290 # Replica Vest of Elements [mail chest]
+        costs:
+          515: 75
+
+      - id: 78289 # Replica Bindings of Elements [mail wrists]
+        costs:
+          515: 55
+
+      - id: 78291 # Replica Gauntlets of Elements [mail hands]
+        costs:
+          515: 55
+
+      - id: 78293 # Replica Cord of Elements [mail waist]
+        costs:
+          515: 55
+
+      - id: 78287 # Replica Kilt of Elements [mail legs]
+        costs:
+          515: 75
+
+      - id: 78292 # Replica Boots of Elements [mail feet]
+        costs:
+          515: 55
+
+      # Paladin
+
+      - id: 78307 # Replica Lightforge Helm [plate head]
+        costs:
+          515: 75
+
+      - id: 78308 # Replica Lightforge Spaulders [plate shoulders]
+        costs:
+          515: 75
+
+      - id: 78306 # Replica Lightforge Breastplate [plate chest]
+        costs:
+          515: 75
+
+      - id: 78304 # Replica Lightforge Bracers [plate wrists]
+        costs:
+          515: 55
+
+      - id: 78303 # Replica Lightforge Gauntlets [plate hands]
+        costs:
+          515: 55
+
+      - id: 78302 # Replica Lightforge Belt [plate waist]
+        costs:
+          515: 55
+
+      - id: 78305 # Replica Lightforge Legplates [plate legs]
+        costs:
+          515: 75
+
+      - id: 78309 # Replica Lightforge Boots [plate feet]
+        costs:
+          515: 55
+
+      # Warrior
+
+      - id: 78322 # Replica Helm of Valor [plate head]
+        costs:
+          515: 75
+
+      - id: 78325 # Replica Spaulders of Valor [plate shoulders]
+        costs:
+          515: 75
+
+      - id: 78323 # Replica Breastplate of Valor [plate chest]
+        costs:
+          515: 75
+
+      - id: 78321 # Replica Bracers of Valor [plate wrists]
+        costs:
+          515: 55
+
+      - id: 78320 # Replica Gauntlets of Valor [plate hands]
+        costs:
+          515: 55
+
+      - id: 78319 # Replica Belt of Valor [plate waist]
+        costs:
+          515: 55
+
+      - id: 78324 # Replica Legplates of Valor [plate legs]
+        costs:
+          515: 75
+
+      - id: 78318 # Replica Boots of Valor [plate feet]
+        costs:
+          515: 55

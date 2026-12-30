@@ -1,0 +1,31 @@
+things:
+  - id: 55305
+    type: "vendor"
+    name: "Carl Goodup"
+    note: "Balloon Vendor"
+
+    locations:
+      here: # unknown
+        - 49.8 85.6
+
+    contents:
+
+      - id: 73762 # Darkmoon Balloon [pet]
+        costs:
+          515: 90
+
+      - id: 164969 # Horse Balloon [pet]
+        costs:
+          515: 90
+
+      - id: 164971 # Murloc Balloon [pet]
+        costs:
+          515: 90
+
+      - id: 164970 # Wolf Balloon [pet]
+        costs:
+          515: 90
+
+      - id: 75042 # Flimsy Yellow Balloon [toy]
+        costs:
+          0: 1 # Gold

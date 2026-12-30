@@ -1,0 +1,39 @@
+things:
+  - id: 85484
+    type: "vendor"
+    name: "Chester"
+    note: "Vestments and Oddities"
+
+    locations:
+      here: # unknown
+        - 51.2 75.0
+
+    contents:
+
+      - id: 116139 # Haunting Memento [toy]
+        costs:
+          515: 90
+
+      - id: 122238 # Music Roll: Darkmoon Carousel
+        costs:
+          515: 90
+
+      - id: 116052 # Nobleman's Coat [subclass=5 chest]
+        costs:
+          515: 75
+
+      - id: 116137 # Noblewoman's Finery [subclass=5 chest]
+        costs:
+          515: 75
+
+      - id: 116133 # Nobleman's Pantaloons [subclass=5 legs]
+        costs:
+          515: 75
+
+      - id: 116136 # Noblewoman's Skirt [subclass=5 legs]
+        costs:
+          515: 75
+
+      - id: 116134 # Noble's Fancy Boots [subclass=5 feet]
+        costs:
+          515: 55

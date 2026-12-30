@@ -1,0 +1,15 @@
+things:
+  - id: 14845
+    type: "vendor"
+    name: "Stamp Thunderhorn"
+    note: "Food Vendor"
+
+    locations:
+      here: # unknown
+        - 52.8 68.6
+
+    contents:
+
+      - id: 162539 # Hot Buttered Popcorn [toy]
+        costs:
+          515: 50

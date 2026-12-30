@@ -1,0 +1,40 @@
+things:
+  - id: 14828
+    type: "vendor"
+    name: "Gelvas Grimegate"
+    note: "Souvenir & Toy Prizes"
+
+    locations:
+      here: # unknown
+        - 48.0 64.8
+
+    contents:
+
+      - id: 73762 # Darkmoon Balloon [pet]
+        costs:
+          515: 90
+
+      - id: 97994 # Darkmoon Seesaw [toy]
+        costs:
+          515: 50
+
+      - id: 90899 # Darkmoon Whistle [toy]
+        costs:
+          515: 90
+
+      - id: 78340 # Cloak of the Darkmoon Faire [cloak]
+        costs:
+          515: 90
+
+      - id: 78341 # Darkmoon Hammer [2h ? mace]
+        costs:
+          515: 75
+
+      # Some day :(
+      # - id: 77256 # Darkmoon "Sword" [cosmetic 2h sword]
+      #   costs:
+      #     515: 20
+
+      - id: 19295 # Darkmoon Flower [off-hand]
+        costs:
+          515: 1

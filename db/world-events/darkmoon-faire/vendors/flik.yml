@@ -1,0 +1,18 @@
+things:
+  - id: 14860
+    type: "vendor"
+    name: "Flik"
+
+    locations:
+      here: # unknown
+        - 59.8 76
+
+    contents:
+
+      - id: 11026 # Tree Frog Box [pet]
+        costs:
+          0: 1 # Gold
+
+      - id: 11027 # Wood Frog Box [pet]
+        costs:
+          0: 1 # Gold

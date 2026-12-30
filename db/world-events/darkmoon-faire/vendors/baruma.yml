@@ -1,0 +1,354 @@
+things:
+  - id: 57983
+    type: "vendor"
+    name: "Baruma"
+    note: "Replica Armor Prizes"
+
+    locations:
+      here: # unknown
+        - 47.4 66.2
+
+    groups:
+      - name: ":class-mage: Sorcerer's Regalia"
+        range: 8
+        sortKey: "d2-1"
+      
+      - name: ":class-priest: Vestments of the Virtuous"
+        range: 8
+        sortKey: "d2-2"
+      
+      - name: ":class-warlock: Deathmist Raiment"
+        range: 8
+        sortKey: "d2-3"
+      
+      - name: ":class-druid: Feralheart Raiment"
+        range: 8
+        sortKey: "d2-4"
+      
+      - name: ":class-rogue: Darkmantle Armor"
+        range: 8
+        sortKey: "d2-5"
+      
+      - name: ":class-hunter: Beastmaster Armor"
+        range: 8
+        sortKey: "d2-6"
+      
+      - name: ":class-shaman: The Five Thunders"
+        range: 8
+        sortKey: "d2-7"
+      
+      - name: ":class-paladin: Soulforge Armor"
+        range: 8
+        sortKey: "d2-8"
+      
+      - name: ":class-warrior: Battlegear of Heroism"
+        range: 8
+        sortKey: "d2-9"
+
+    contents:
+
+      # Mage
+
+      - id: 78198 # Replica Sorcerer's Crown [cloth head]
+        costs:
+          515: 75
+
+      - id: 78201 # Replica Sorcerer's Mantle [cloth shoulders]
+        costs:
+          515: 75
+
+      - id: 78200 # Replica Sorcerer's Robes [cloth chest]
+        costs:
+          515: 75
+
+      - id: 78203 # Replica Sorcerer's Bindings [cloth wrists]
+        costs:
+          515: 55
+
+      - id: 78197 # Replica Sorcerer's Gloves [cloth hands]
+        costs:
+          515: 55
+
+      - id: 78202 # Replica Sorcerer's Belt [cloth waist]
+        costs:
+          515: 55
+
+      - id: 78199 # Replica Sorcerer's Leggings [cloth legs]
+        costs:
+          515: 75
+
+      - id: 78196 # Replica Sorcerer's Boots [cloth feet]
+        costs:
+          515: 55
+
+      # Priest
+
+      - id: 78216 # Replica Virtuous Crown [cloth head]
+        costs:
+          515: 75
+
+      - id: 78213 # Replica Virtuous Mantle [cloth shoulders]
+        costs:
+          515: 75
+
+      - id: 78212 # Replica Virtuous Robe [cloth chest]
+        costs:
+          515: 75
+
+      - id: 78215 # Replica Virtuous Bracers [cloth wrists]
+        costs:
+          515: 55
+
+      - id: 78217 # Replica Virtuous Gloves [cloth hands]
+        costs:
+          515: 55
+
+      - id: 78218 # Replica Virtuous Belt [cloth waist]
+        costs:
+          515: 55
+
+      - id: 78214 # Replica Virtuous Skirt [cloth legs]
+        costs:
+          515: 75
+
+      - id: 78219 # Replica Virtuous Sandals [cloth feet]
+        costs:
+          515: 55
+
+      # Warlock
+
+      - id: 78230 # Replica Deathmist Mask [cloth head]
+        costs:
+          515: 75
+
+      - id: 78234 # Replica Deathmist Mantle [cloth shoulders]
+        costs:
+          515: 75
+
+      - id: 78237 # Replica Deathmist Robe [cloth chest]
+        costs:
+          515: 75
+
+      - id: 78232 # Replica Deathmist Bracers [cloth wrists]
+        costs:
+          515: 55
+
+      - id: 78236 # Replica Deathmist Wraps [cloth hands]
+        costs:
+          515: 55
+
+      - id: 78233 # Replica Deathmist Belt [cloth waist]
+        costs:
+          515: 55
+
+      - id: 78231 # Replica Deathmist Leggings [cloth legs]
+        costs:
+          515: 75
+
+      - id: 78235 # Replica Deathmist Sandals [cloth feet]
+        costs:
+          515: 55
+
+      # Druid
+
+      - id: 78249 # Replica Feralheart Cowl [leather head]
+        costs:
+          515: 75
+
+      - id: 78247 # Replica Feralheart Spaulders [leather shoulders]
+        costs:
+          515: 75
+
+      - id: 78252 # Replica Feralheart Vest [leather chest]
+        costs:
+          515: 75
+
+      - id: 78253 # Replica Feralheart Bracers [leather wrists]
+        costs:
+          515: 55
+
+      - id: 78248 # Replica Feralheart Gloves [leather hands]
+        costs:
+          515: 55
+
+      - id: 78246 # Replica Feralheart Belt [leather waist]
+        costs:
+          515: 55
+
+      - id: 78250 # Replica Feralheart Kilt [leather legs]
+        costs:
+          515: 75
+
+      - id: 78251 # Replica Feralheart Boots [leather feet]
+        costs:
+          515: 55
+
+      # Rogue
+
+      - id: 78263 # Replica Darkmantle Cap [leather head]
+        costs:
+          515: 75
+
+      - id: 78267 # Replica Darkmantle Spaulders [leather shoulders]
+        costs:
+          515: 75
+
+      - id: 78269 # Replica Darkmantle Tunic [leather chest]
+        costs:
+          515: 75
+
+      - id: 78264 # Replica Darkmantle Bracers [leather wrists]
+        costs:
+          515: 55
+
+      - id: 78266 # Replica Darkmantle Gloves [leather hands]
+        costs:
+          515: 55
+
+      - id: 78265 # Replica Darkmantle Belt [leather waist]
+        costs:
+          515: 55
+
+      - id: 78268 # Replica Darkmantle Pants [leather legs]
+        costs:
+          515: 75
+
+      - id: 78262 # Replica Darkmantle Boots [leather feet]
+        costs:
+          515: 55
+
+      # Hunter
+
+      - id: 78284 # Replica Beastmaster's Cap [mail head]
+        costs:
+          515: 75
+
+      - id: 78281 # Replica Beastmaster's Mantle [mail shoulders]
+        costs:
+          515: 75
+
+      - id: 78282 # Replica Beastmaster's Tunic [mail chest]
+        costs:
+          515: 75
+
+      - id: 78283 # Replica Beastmaster's Bindings [mail wrists]
+        costs:
+          515: 55
+
+      - id: 78278 # Replica Beastmaster's Gloves [mail hands]
+        costs:
+          515: 55
+
+      - id: 78285 # Replica Beastmaster's Belt [mail waist]
+        costs:
+          515: 55
+
+      - id: 78280 # Replica Beastmaster's Pants [mail legs]
+        costs:
+          515: 75
+
+      - id: 78279 # Replica Beastmaster's Boots [mail feet]
+        costs:
+          515: 55
+
+      # Shaman
+
+      - id: 78294 # Replica Coif of The Five Thunders [mail head]
+        costs:
+          515: 75
+
+      - id: 78299 # Replica Pauldrons of The Five Thunders [mail shoulders]
+        costs:
+          515: 75
+
+      - id: 78300 # Replica Vest of The Five Thunders [mail chest]
+        costs:
+          515: 75
+
+      - id: 78296 # Replica Bindings of The Five Thunders [mail wrists]
+        costs:
+          515: 55
+
+      - id: 78295 # Replica Gauntlets of The Five Thunders [mail hands]
+        costs:
+          515: 55
+
+      - id: 78297 # Replica Cord of The Five Thunders [mail waist]
+        costs:
+          515: 55
+
+      - id: 78301 # Replica Kilt of The Five Thunders [mail legs]
+        costs:
+          515: 75
+
+      - id: 78298 # Replica Boots of The Five Thunders [mail feet]
+        costs:
+          515: 55
+
+      # Paladin
+
+      - id: 78312 # Replica Soulforge Helm [plate head]
+        costs:
+          515: 75
+
+      - id: 78316 # Replica Soulforge Spaulders [plate shoulders]
+        costs:
+          515: 75
+
+      - id: 78313 # Replica Soulforge Breastplate [plate chest]
+        costs:
+          515: 75
+
+      - id: 78317 # Replica Soulforge Bracers [plate wrists]
+        costs:
+          515: 55
+
+      - id: 78314 # Replica Soulforge Gauntlets [plate hands]
+        costs:
+          515: 55
+
+      - id: 78311 # Replica Soulforge Belt [plate waist]
+        costs:
+          515: 55
+
+      - id: 78315 # Replica Soulforge Legplates [plate legs]
+        costs:
+          515: 75
+
+      - id: 78310 # Replica Soulforge Boots [plate feet]
+        costs:
+          515: 55
+
+      # Warrior
+
+      - id: 78330 # Replica Helm of Heroism [plate head]
+        costs:
+          515: 75
+
+      - id: 78332 # Replica Spaulders of Heroism [plate shoulders]
+        costs:
+          515: 75
+
+      - id: 78328 # Replica Breastplate of Heroism [plate chest]
+        costs:
+          515: 75
+
+      - id: 78327 # Replica Bracers of Heroism [plate wrists]
+        costs:
+          515: 55
+
+      - id: 78329 # Replica Gauntlets of Heroism [plate hands]
+        costs:
+          515: 55
+
+      - id: 78333 # Replica Belt of Heroism [plate waist]
+        costs:
+          515: 55
+
+      - id: 78331 # Replica Legplates of Heroism [plate legs]
+        costs:
+          515: 75
+
+      - id: 78326 # Replica Boots of Heroism [plate feet]
+        costs:
+          515: 55

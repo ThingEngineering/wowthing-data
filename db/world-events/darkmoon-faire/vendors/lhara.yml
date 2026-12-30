@@ -1,0 +1,53 @@
+things:
+  - id: 14846
+    type: "vendor"
+    name: "Lhara"
+    note: "Pet & Mount Prizes"
+
+    locations:
+      here: # unknown
+        - 48.6 69.8
+
+    contents:
+
+      - id: 153485 # Darkmoon Dirigible [mount]
+        costs:
+          515: 1000
+
+      - id: 73766 # Darkmoon Dancing Bear [mount]
+        costs:
+          515: 180
+
+      - id: 72140 # Swift Forest Strider [mount]
+        costs:
+          515: 180
+
+      # 0
+
+      - id: 73762 # Darkmoon Balloon [pet]
+        costs:
+          515: 90
+
+      - id: 74981 # Darkmoon Cub [pet]
+        costs:
+          515: 90
+
+      - id: 91003 # Darkmoon Hatchling [pet]
+        costs:
+          515: 90
+
+      - id: 73764 # Darkmoon Monkey [pet]
+        costs:
+          515: 90
+
+      - id: 73903 # Darkmoon Tonk [pet]
+        costs:
+          515: 90
+
+      - id: 73765 # Darkmoon Turtle [pet]
+        costs:
+          515: 90
+
+      - id: 73905 # Darkmoon Zeppelin [pet]
+        costs:
+          515: 90

@@ -1,0 +1,19 @@
+things:
+  - id: 56069
+    type: "vendor"
+    name: "Tatia Brine"
+    note: "Fishing Supplies"
+
+    locations:
+      here: # unknown
+        - 52.6 88.6
+
+    contents:
+
+      - id: 6325 # Recipe: Brilliant Smallfish [cooking]
+        costs:
+          0: 1 # Gold
+
+      - id: 6330 # Recipe: Bristle Whisker Catfish [cooking]
+        costs:
+          0: 1 # Gold

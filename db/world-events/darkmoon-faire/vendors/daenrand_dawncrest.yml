@@ -1,0 +1,155 @@
+things:
+  - id: 56335
+    type: "vendor"
+    name: "Daenrand Dawncrest"
+    note: "Heirloom Prizes"
+
+    locations:
+      here: # unknown
+        - 47.8 66.6
+
+    groups:
+      - name: "Heirloom Armor"
+        range: 14
+        sortKey: "h-1"
+
+      - name: "Heirloom Weapons"
+        range: -1
+        sortKey: "h-2"
+
+    contents:
+      # 0 set=1424
+
+      - id: 122360 # Tattered Dreadmist Mantle [cloth shoulders]
+        costs:
+          515: 50
+
+      - id: 122384 # Tattered Dreadmist Robe [cloth chest]
+        costs:
+          515: 50
+
+      # 0 set=1427
+
+      - id: 122358 # Stained Shadowcraft Spaulders [leather shoulders]
+        costs:
+          515: 50
+
+      - id: 122383 # Stained Shadowcraft Tunic [leather chest]
+        costs:
+          515: 50
+
+      # 0
+
+      - id: 122359 # Preened Ironfeather Shoulders [leather shoulders]
+        costs:
+          515: 50
+
+      - id: 122382 # Preened Ironfeather Breastplate [leather chest]
+        costs:
+          515: 50
+
+      # 0 set=1429
+
+      - id: 122357 # Mystical Pauldrons of Elements [mail shoulders]
+        costs:
+          515: 50
+
+      - id: 122380 # Mystical Vest of Elements [mail chest]
+        costs:
+          515: 50
+
+      # 0
+
+      - id: 122356 # Champion Herod's Shoulder [mail shoulders]
+        costs:
+          515: 50
+
+      - id: 122379 # Champion's Deathdealer Breastplate [mail chest]
+        costs:
+          515: 50
+
+      # 0 set=853
+
+      - id: 122388 # Burnished Pauldrons of Might [plate shoulders]
+        costs:
+          515: 50
+
+      - id: 122387 # Burnished Breastplate of Might [plate chest]
+        costs:
+          515: 50
+
+      # 0 set=1431
+
+      - id: 122355 # Polished Spaulders of Valor [plate shoulders]
+        costs:
+          515: 50
+
+      - id: 122381 # Polished Breastplate of Valor [plate chest]
+        costs:
+          515: 50
+
+      # 0
+
+      - id: 122354 # Devout Aurastone Hammer [1h ? mace]
+        costs:
+          515: 50
+
+      - id: 122385 # Venerable Mass of McGowan [1h ? mace]
+        costs:
+          515: 50
+
+      - id: 122389 # Bloodsoaked Skullforge Reaver [1h ? sword]
+        costs:
+          515: 50
+
+      - id: 122351 # Venerable Dal'Rend's Sacred Charge [1h ? sword]
+        costs:
+          515: 50
+
+      - id: 122350 # Balanced Heartseeker [? dagger]
+        costs:
+          515: 50
+
+      - id: 269992 # Sharpened Arcanite Warglaive [warglaive]
+        costs:
+          515: 50
+
+      - id: 122349 # Bloodied Arcanite Reaper [2h ? axe]
+        costs:
+          515: 75
+
+      - id: 122386 # Repurposed Lava Dredger [2h ? mace]
+        costs:
+          515: 75
+
+      - id: 122363 # Burnished Warden Staff [staff]
+        costs:
+          515: 75
+
+      - id: 122353 # Dignified Headmaster's Charge [staff]
+        costs:
+          515: 75
+
+      - id: 122352 # Charmed Ancient Bone Bow [bow]
+        costs:
+          515: 75
+
+      - id: 122390 # Musty Tome of the Lost [off-hand]
+        costs:
+          515: 50
+
+      - id: 122391 # Flamescarred Draconian Deflector [shield]
+        costs:
+          515: 50
+
+      - id: 122392 # Weathered Observer's Shield [shield]
+        costs:
+          515: 50
+      
+      - id: 122362 # Discerning Eye of the Beast [trinket]
+        costs:
+          515: 70
+
+      - id: 122361 # Swift Hand of Justice [trinket]
+        costs:
+          515: 70

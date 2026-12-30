@@ -1,0 +1,15 @@
+things:
+  - id: 55278
+    type: "vendor"
+    name: "Boomie Sparks"
+    note: "Fireworks"
+
+    locations:
+      here: # unknown
+        - 48.6 74.3
+
+    contents:
+
+      - id: 138202 # Sparklepony XL [toy]
+        costs:
+          515: 150
