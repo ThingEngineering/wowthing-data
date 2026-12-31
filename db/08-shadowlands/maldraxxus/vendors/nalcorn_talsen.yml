@@ -1,0 +1,170 @@
+things:
+  - id: 173003
+    type: "vendor"
+    name: "Nalcorn Talsen"
+    note: "Undying Army Quartermaster"
+
+    locations:
+      here: # maldraxxus
+        - 50.6 53.4
+
+    groups:
+      - name: "{faction:2410} - Misc"
+        range: 15
+        sortKey: "rep-undying-1"
+
+      - name: "{faction:2410} - Transmog"
+        range: -1
+        sortKey: "rep-undying-2"
+
+    contents:
+
+      - id: 182082 # Lurid Bloodtusk [mount]
+        costs:
+          0: 24000 # Gold
+        requirements:
+          - "reputation 2410 exalted"
+
+      - id: 181272 # Toenail [pet]
+        costs:
+          1163036: 250 # Polished Pet Charm
+        requirements:
+          - "reputation 2410 revered"
+
+      - id: 284498 # Maldraxxi Anima Crystal [decor]
+        costs:
+          1813: 300
+
+      - id: 284506 # Suspended Lich Scroll [decor]
+        costs:
+          1813: 300
+
+      - id: 183189 # Illusion: Undying Spirit
+        costs:
+          0: 1250 # Gold
+        requirements:
+          - "reputation 2410 exalted"
+
+      - id: 183095 # Plans: Shadowsteel Pauldrons [blacksmithing]
+        costs:
+          0: 1080 # Gold
+        requirements:
+          - "reputation 2410 honored"
+
+      - id: 183858 # Schematic: Wormhole Generator: Shadowlands [engineering]
+        costs:
+          0: 1080 # Gold
+        requirements:
+          - "reputation 2410 honored"
+
+      - id: 183104 # Technique: Contract: The Undying Army [inscription]
+        costs:
+          0: 1412 # Gold
+        requirements:
+          - "reputation 2410 revered"
+
+      - id: 183101 # Pattern: Shadowlace Cloak [tailoring]
+        costs:
+          0: 1080 # Gold
+        requirements:
+          - "reputation 2410 honored"
+
+      - id: 217596 # Glyph of Abomination Limb [death knight]
+        costs:
+          0: 5000 # Gold
+        requirements:
+          - "reputation 2410 honored"
+
+      - id: 217592 # Glyph of Adaptive Swarm [druid]
+        costs:
+          0: 4000 # Gold
+        requirements:
+          - "reputation 2410 honored"
+
+      - id: 217593 # Glyph of Death Chakram [hunter]
+        costs:
+          0: 5000 # Gold
+        requirements:
+          - "reputation 2410 honored"
+
+      - id: 217599 # Glyph of Primordial Wave [shaman]
+        costs:
+          0: 5000 # Gold
+        requirements:
+          - "reputation 2410 honored"
+
+      - id: 183244 # Memory of the Rattle of the Maw [legendary]
+        costs:
+          0: 1100 # Gold
+
+      - id: 183112 # Animated Radius [quest/pet?]
+        costs:
+          1163036: 250
+
+      # 0
+
+      - id: 184741 # Apprentice Necromancer's Gloves [cloth hands]
+        costs:
+          0: 5 # Gold
+        requirements:
+          - "reputation 2410 honored"
+
+      - id: 184736 # Robe of the March Warden [cloth chest]
+        costs:
+          0: 22 # Gold
+        requirements:
+          - "reputation 2410 exalted"
+
+      - id: 184739 # Pallid Stitched Gloves [leather hands]
+        costs:
+          0: 5 # Gold
+        requirements:
+          - "reputation 2410 honored"
+
+      - id: 184745 # Tunic of the March Warden [leather chest]
+        costs:
+          0: 24 # Gold
+        requirements:
+          - "reputation 2410 exalted"
+
+      - id: 184742 # Rattling Bonefists [mail hands]
+        costs:
+          0: 5 # Gold
+        requirements:
+          - "reputation 2410 honored"
+
+      - id: 184738 # Chainmail of the March Warden [mail chest]
+        costs:
+          0: 22 # Gold
+        requirements:
+          - "reputation 2410 exalted"
+
+      - id: 184740 # Fortified Jawcrackers [plate hands]
+        costs:
+          0: 5 # Gold
+        requirements:
+          - "reputation 2410 honored"
+
+      - id: 184737 # Chestplate of the March Warden [plate chest]
+        costs:
+          0: 22 # Gold
+        requirements:
+          - "reputation 2410 exalted"
+
+      - id: 181807 # Barbarous Osteowings [subclass=5 back]
+        costs:
+          0: 400 # Gold
+        requirements:
+          - "reputation 2410 exalted"
+
+      - id: 181808 # Death Fetish [subclass=5 back]
+        costs:
+          0: 500 # Gold
+        requirements:
+          - "reputation 2410 exalted"
+
+      - id: 180456 # Colors of the Undying Army [tabard]
+        costs:
+          0: 200 # Gold
+        requirements:
+          - "reputation 2410 exalted"

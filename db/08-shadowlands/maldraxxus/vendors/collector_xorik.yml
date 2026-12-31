@@ -1,0 +1,33 @@
+things:
+  - id: 274682
+    type: "vendor"
+    name: "Collector Xorik"
+    note: "Decor Specialist"
+
+    locations:
+      here: # maldraxxus
+        - 50.8 53.4
+
+    contents:
+
+      # 0
+
+      - id: 284496 # Highback Bonewood Chair
+        costs:
+          1813: 200
+
+      - id: 284502 # Maldraxxi Horned Beast Skull
+        costs:
+          1813: 200
+
+      - id: 284500 # Maldraxxi Shielding Lattice
+        costs:
+          1813: 500
+
+      - id: 284492 # Open Bonewood Barrel
+        costs:
+          1813: 200
+
+      - id: 284494 # Ossified Maldraxxi Spike
+        costs:
+          1813: 200
