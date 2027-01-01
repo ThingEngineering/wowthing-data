@@ -178,6 +178,8 @@
     01-the-burning-crusade/terokkar_forest.yml
     01-the-burning-crusade/zangarmarsh.yml
     -
+    01-the-burning-crusade/ghostlands.yml
+    -
     01-the-burning-crusade/shattrath_city.yml
     01-the-burning-crusade/timewalking.yml
 
@@ -251,6 +253,7 @@ housing/_.yml
     housing/razorwind_shores.yml
 
 trading-post/_.yml
+    trading-post/2027.yml
     trading-post/2026.yml
     trading-post/2025.yml
 
