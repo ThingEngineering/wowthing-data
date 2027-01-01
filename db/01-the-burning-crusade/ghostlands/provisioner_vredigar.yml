@@ -1,0 +1,113 @@
+things:
+  - id: 16528
+    type: "vendor"
+    name: "Provisioner Vredigar"
+
+    locations:
+      here: # ghostlands
+        - 47.6 32.8 horde
+
+    groups:
+      - name: "{faction:922}"
+        range: -1
+        sortKey: "rep-tranq"
+
+    contents:
+
+      # 0
+
+      - id: 257419 # Sin'dorei Crafter's Forge [decor]
+        costs:
+          0: 5000 # Gold
+        requirements:
+          - "reputation 922 exalted"
+
+      - id: 256049 # Sin'dorei Sleeper [decor]
+        costs:
+          0: 5000 # Gold
+        requirements:
+          - "reputation 922 exalted"
+
+      - id: 22991 # Apprentice Boots [cloth feet]
+        costs:
+          0: 1 # Gold
+        requirements:
+          - "reputation 922 friendly"
+
+      - id: 28155 # Apothecary's Waistband [cloth waist]
+        costs:
+          0: 1 # Gold
+        requirements:
+          - "reputation 922 honored"
+
+      - id: 22986 # Apothecary's Robe [cloth chest]
+        costs:
+          0: 1 # Gold
+        requirements:
+          - "reputation 922 revered"
+
+      - id: 22992 # Bogwalker Boots [leather feet]
+        costs:
+          0: 1 # Gold
+        requirements:
+          - "reputation 922 friendly"
+
+      - id: 28158 # Batskin Belt [leather waist]
+        costs:
+          0: 1 # Gold
+        requirements:
+          - "reputation 922 honored"
+
+      - id: 132571 # Woodrunner's Footpads [mail feet]
+        costs:
+          0: 1 # Gold
+        requirements:
+          - "reputation 922 friendly"
+
+      - id: 132573 # Tranquillen Pathfinder's Cinch [mail waist]
+        costs:
+          0: 1 # Gold
+        requirements:
+          - "reputation 922 honored"
+
+      - id: 22987 # Deathstalker's Vest [leather chest]
+        costs:
+          0: 1 # Gold
+        requirements:
+          - "reputation 922 revered"
+
+      - id: 132572 # Deathstalker's Hauberk [mail chest]
+        costs:
+          0: 1 # Gold
+        requirements:
+          - "reputation 922 revered"
+
+      - id: 22993 # Volunteer's Greaves [plate feet]
+        costs:
+          0: 1 # Gold
+        requirements:
+          - "reputation 922 friendly"
+
+      - id: 28162 # Tranquillien Defender's Girdle [plate waist]
+        costs:
+          0: 1 # Gold
+        requirements:
+          - "reputation 922 honored"
+
+      - id: 22985 # Suncrown Breastplate [plate chest]
+        costs:
+          0: 1 # Gold
+        requirements:
+          - "reputation 922 revered"
+
+      - id: 22990 # Tranquillien Champion's Cloak [cloak]
+        costs:
+          0: 1 # Gold
+        requirements:
+          - "reputation 922 exalted"
+
+      - id: 28164 # Tranquillien Flamberge [2h ? sword]
+        costs:
+          0: 1 # Gold
+        requirements:
+          - "reputation 922 friendly"
