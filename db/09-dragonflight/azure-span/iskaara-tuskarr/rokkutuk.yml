@@ -1,0 +1,160 @@
+things:
+  - id: 194059
+    type: "vendor"
+    name: "Rokkutuk"
+    note: "Lead Craftsman"
+
+    locations:
+      here: # the_azure_span
+        - 13.8 50
+
+    groups:
+      - name: "{faction:2511} - Professions"
+        range: -1
+        sortKey: rep-it-4
+
+    contents:
+
+      - id: 198102 # Recipe: Impossibly Sharp Cutting Knife [cooking]
+        costs:
+          2003: 400
+        requirements:
+          - "reputation 2511 renown-15"
+
+      - id: 199816 # Formula: Enchant Chest - Accelerated Agility [enchanting]
+        costs:
+          2003: 50
+        requirements:
+          - "reputation 2511 renown-10"
+
+      - id: 199815 # Formula: Enchant Cloak - Regenerative Leech [enchanting]
+        costs:
+          2003: 50
+        requirements:
+          - "reputation 2511 renown-10"
+
+      - id: 198894 # Technique: Highland Drake: Black Hair [inscription]
+        costs:
+          2003: 25
+        requirements:
+          - "reputation 2511 renown-13"
+
+      - id: 198940 # Technique: Contract: Iskaara Tuskarr [inscription]
+        costs:
+          2003: 200
+        requirements:
+          - "reputation 2511 renown-25"
+
+      - id: 194611 # Design: Energized Ysemerald [jewelcrafting]
+        costs:
+          2003: 50
+        requirements:
+          - "reputation 2511 renown-10"
+
+      - id: 194726 # Design: Kalu'ak Figurine [jewelcrafting]
+        costs:
+          2003: 50
+        requirements:
+          - "reputation 2511 renown-10"
+
+      - id: 194610 # Design: Keen Ysemerald [jewelcrafting]
+        costs:
+          2003: 50
+        requirements:
+          - "reputation 2511 renown-10"
+
+      - id: 194603 # Design: Radiant Alexstraszite [jewelcrafting]
+        costs:
+          2003: 50
+        requirements:
+          - "reputation 2511 renown-10"
+
+      - id: 194602 # Design: Sensei's Alexstraszite [jewelcrafting]
+        costs:
+          2003: 50
+        requirements:
+          - "reputation 2511 renown-10"
+
+      - id: 194634 # Design: Idol of the Dreamer [jewelcrafting]
+        costs:
+          2003: 400
+        requirements:
+          - "reputation 2511 renown-15"
+
+      - id: 194633 # Design: Idol of the Spell-Weaver [jewelcrafting]
+        costs:
+          2003: 400
+        requirements:
+          - "reputation 2511 renown-15"
+
+      - id: 194660 # Design: Fine-Print Trifocals [jewelcrafting]
+        costs:
+          2003: 500
+        requirements:
+          - "reputation 2511 renown-18"
+
+      - id: 194663 # Design: Resonant Focus [jewelcrafting]
+        costs:
+          2003: 500
+        requirements:
+          - "reputation 2511 renown-18"
+
+      - id: 284255 # Pattern: Beloved Ottuk Plushie [leatherworking]
+        costs:
+          2003: 400
+        requirements:
+          - "reputation 2511 renown-11"
+
+      - id: 284256 # Pattern: Beloved Ottuuuuuuk Plushie [leatherworking]
+        costs:
+          2003: 400
+        requirements:
+          - "reputation 2511 renown-11"
+
+      - id: 193875 # Pattern: Allied Heartwarming Fur Coat [leatherworking]
+        costs:
+          2003: 400
+        requirements:
+          - "reputation 2511 renown-15"
+
+      - id: 193876 # Pattern: Snowball Makers [leatherworking]
+        costs:
+          2003: 400
+        requirements:
+          - "reputation 2511 renown-15"
+
+      - id: 198465 # Pattern: Expert Skinner's Cap [leatherworking]
+        costs:
+          2003: 500
+        requirements:
+          - "reputation 2511 renown-18"
+
+      - id: 198459 # Pattern: Lavish Floral Pack [leatherworking]
+        costs:
+          2003: 500
+        requirements:
+          - "reputation 2511 renown-18"
+
+      - id: 198458 # Pattern: Resplendent Cover [leatherworking]
+        costs:
+          2003: 500
+        requirements:
+          - "reputation 2511 renown-18"
+
+      - id: 198461 # Pattern: Shockproof Gloves [leatherworking]
+        costs:
+          2003: 500
+        requirements:
+          - "reputation 2511 renown-18"
+
+      - id: 194311 # Pattern: Tuskarr Beanbag [leatherworking]
+        costs:
+          2003: 750
+        requirements:
+          - "reputation 2511 renown-23"
+
+      - id: 197981 # Pattern: Finished Prototype Regal Barding [leatherworking]
+        costs:
+          2003: 750
+        requirements:
+          - "reputation 2511 renown-29"

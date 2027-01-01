@@ -1,0 +1,100 @@
+things:
+  - id: 201105
+    type: "vendor"
+    name: "Kazzi"
+
+    locations:
+      here: # the_azure_span
+        - 65.8 12.6
+
+    groups:
+      - name: "{faction:2526}"
+        range: -1
+        sortKey: rep-wf
+
+    contents:
+
+      - id: 202255 # Driftling [pet]
+        costs:
+          2003: 150
+        requirements:
+          - "reputation 2526 exalted"
+
+      - id: 203734 # Snow Blanket [toy]
+        costs:
+          2003: 200
+        requirements: &revered
+          - "reputation 2526 revered"
+
+      - id: 204678 # Pattern: Paw-Made Winterpelt Reagent Bag
+        costs:
+          2003: 200
+        requirements: *revered
+
+      - id: 202289 # Recipe: Firewater Sorbet
+        costs:
+          2003: 750
+        requirements: *revered
+
+      - id: 197006 # Cliffside Wylderdrake: Plated Nose
+        costs:
+          2003: 50
+        requirements: &honored
+          - "reputation 2526 honored"
+
+      - id: 197129 # Highland Drake: Sleek Horns
+        costs:
+          2003: 50
+        requirements: *honored
+
+      - id: 202273 # Renewed Proto-Drake: Stubby Snout
+        costs:
+          2003: 50
+        requirements: *honored
+
+      - id: 197583 # Windborne Velocidrake: Exposed Finned Back
+        costs:
+          2003: 50
+        requirements: *honored
+
+      - id: 196995 # Cliffside Wylderdrake: Spiked Horns
+        costs:
+          2003: 100
+        requirements: *revered
+
+      - id: 197102 # Highland Drake: Horned Chin
+        costs:
+          2003: 100
+        requirements: *revered
+
+      - id: 202279 # Renewed Proto-Drake: Malevolent Horns
+        costs:
+          2003: 100
+        requirements: *revered
+
+      - id: 197629 # Windborne Velocidrake: Spiked Neck
+        costs:
+          2003: 100
+        requirements: *revered
+
+      # 0
+
+      - id: 204354 # Hollowed Furbolg Food Pack [subclass=5 back]
+        costs:
+          2003: 500
+        requirements: *honored
+
+      - id: 203995 # Winter Pelt Cloak [subclass=5 back]
+        costs:
+          2003: 75
+        requirements: *honored
+
+      - id: 204355 # Hollowed Winterpelt Food Pack [subclass=5 back]
+        costs:
+          2003: 500
+        requirements: *revered
+
+      - id: 202282 # Winterpelt Mending Totem [1h ? mace]
+        costs:
+          2003: 150
+        requirements: *honored
