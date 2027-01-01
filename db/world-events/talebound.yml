@@ -570,7 +570,7 @@ things:
         - 49.6 65.4
     
     groups:
-      - name: "Achievements"
+      - name: "Talebound - Achievements"
         sortKey: "talebound-0"
         range: -1
 
